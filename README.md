@@ -1,0 +1,74 @@
+# China Public Holidays 2027 & Make-Up Workdays (调休) — `.ics` Calendar Feeds & JSON Dataset
+
+Official 2027 China State Council public holiday schedule, **all 5 swapped weekend make-up workdays (`调休` / Tiàoxiū)**, Chinese traditional festivals, 24 Solar Terms, and Lunar 1st/15th (`初一/十五`) days — provided as clean, ad-free **RFC 5545 `.ics` feeds** and a structured **JSON dataset**.
+
+Maintained by **[Lunarli Chinese Perpetual Calendar](https://lunarli.com/)** — featuring an interactive **[2027 China Public Holidays, Trip Crowd Checker & Real Business Days Calculator](https://lunarli.com/china-public-holidays-2027)**.
+
+---
+
+## One-Click Calendar Subscriptions (`.ics`)
+
+Subscribe in **Apple Calendar**, **Google Calendar**, **Outlook**, or **Thunderbird** using these auto-updated HTTPS URLs:
+
+| Calendar Feed | Live Subscription URL | Events Included |
+|---|---|---|
+| **2027 China Public Holidays & 5 Make-Up Workdays** | `https://lunarli.com/feeds/china-public-holidays-2027.ics` | 29 official holiday days + 5 swapped working weekends (`调休`) |
+| **2027 Chinese Traditional Festivals** | `https://lunarli.com/feeds/chinese-festivals-2027.ics` | Chinese New Year, Lantern, Qingming, Dragon Boat, Qixi, Mid-Autumn, Double Ninth, Laba, etc. |
+| **2027 Chinese 24 Solar Terms (二十四节气)** | `https://lunarli.com/feeds/solar-terms-2027.ics` | All 24 astronomical solar terms (Lichun Feb 4, Dongzhi Dec 22, etc.) |
+| **2027 Lunar 1st & 15th Days (初一 / 十五)** | `https://lunarli.com/feeds/lunar-1st-15th-2027.ics` | All 25 lunar new-moon & full-moon observance dates |
+
+---
+
+## Official 2027 Mainland China Public Holidays (7 Holidays)
+
+| Holiday | Official Dates | Duration | Make-Up Workdays (`调休`) | Travel / Business Impact |
+|---|---|---:|---|---|
+| **New Year's Day (元旦)** | `2027-01-01` – `2027-01-03` | 3 days | None | Moderate city tourism |
+| **Spring Festival / CNY (春节)** | `2027-02-05` – `2027-02-13` | **9 days** | `2027-01-31` (Sun), `2027-02-14` (Sun) | Extreme travel rush (Chunyun) & 6-week factory/logistics slowdown |
+| **Qingming Festival (清明节)** | `2027-04-03` – `2027-04-05` | 3 days | None | Spring short-haul travel |
+| **Labor Day (劳动节)** | `2027-05-01` – `2027-05-05` | **5 days** | `2027-05-08` (Sat) | Peak domestic tourism surge |
+| **Dragon Boat Festival (端午节)** | `2027-06-09` | 1 day | None | Midweek holiday (Wed) |
+| **Mid-Autumn Festival (中秋节)** | `2027-09-15` | 1 day | None | Midweek holiday (Wed) |
+| **National Day Golden Week (国庆节)** | `2027-10-01` – `2027-10-07` | **7 days** | `2027-09-26` (Sun), `2027-10-09` (Sat) | Extreme nationwide tourist crowds |
+
+### All 5 Make-Up Workdays (`调休`) in 2027
+On these 5 weekend dates, Chinese banks, offices, customs brokers, and government agencies operate on **normal weekday schedules**:
+- `2027-01-31` (Sunday) — Spring Festival adjustment
+- `2027-02-14` (Sunday) — Spring Festival adjustment
+- `2027-05-08` (Saturday) — Labor Day adjustment
+- `2027-09-26` (Sunday) — National Day adjustment
+- `2027-10-09` (Saturday) — National Day adjustment
+
+---
+
+## Developer JSON Dataset (`data/china-2027-holidays.json`)
+
+```js
+import data from './data/china-2027-holidays.json' with { type: 'json' };
+
+console.log(data.holidays.length);       // 7 official holidays
+console.log(data.makeupWorkdays.length); // 5 swapped weekend workdays
+```
+
+Includes:
+- `holidays`: Official Mainland China 2027 holidays (`start`, `end`, `days`, `crowdLevel`, bilingual tips)
+- `makeupWorkdays`: All 5 adjusted weekend working dates
+- `regional`: Taiwan, Hong Kong, and Singapore/Malaysia 2027 holiday schedules
+- `factoryShutdownTimeline`: 6-week 2027 CNY manufacturing & ocean/air freight timeline
+
+---
+
+## Interactive Web Tools (Free & Ad-Free)
+
+- **[2027 China Public Holidays, Trip Crowd Checker & Business Days Calculator](https://lunarli.com/china-public-holidays-2027)**
+- **[East Asian Lunar Calendars Compared (China / TW / HK / SG / JP / KR / VN)](https://lunarli.com/east-asian-lunar-calendars)**
+- **[2027 CNY Auspicious Start-Work Dates (开工吉日)](https://lunarli.com/tools/start-work-2027)**
+- **[Lunar-Gregorian Date Converter (1900–2100)](https://lunarli.com/tools/date-calculator)**
+- **[Free Embeddable Today's Lunar Date Widget](https://lunarli.com/tools/widget)**
+- Editions: [English](https://lunarli.com/) · [简体中文](https://lunarli.com/zh/) · [繁體中文](https://lunarli.com/zh-hant/) · [日本語](https://lunarli.com/ja/) · [한국어](https://lunarli.com/ko/)
+
+---
+
+## License
+
+MIT License — free to use in apps, calendars, HR systems, and travel tools. Attribution to [Lunarli](https://lunarli.com/) is appreciated.

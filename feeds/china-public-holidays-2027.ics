@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lunarli//Chinese Perpetual Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 China Public Holidays & Make-up Workdays — Lunarli
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:cn-hol-new-year-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[China Holiday] New Year's Day (Day 1/3)
+DESCRIPTION:3-day long weekend with no make-up workday. Moderate city tourism.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-new-year-2027-d2@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[China Holiday] New Year's Day (Day 2/3)
+DESCRIPTION:3-day long weekend with no make-up workday. Moderate city tourism.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-new-year-2027-d3@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[China Holiday] New Year's Day (Day 3/3)
+DESCRIPTION:3-day long weekend with no make-up workday. Moderate city tourism.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-makeup-2027-01-31@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:[China Make-Up Workday] Adjusted Workday (Spring Festival)
+DESCRIPTION:Official China State Council adjusted working weekend (Tiàoxiū). Banks\, offices\, and normal weekday commute apply. https://lunarli.com/china-public-holidays-2027
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 1/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d2@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 2/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d3@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 3/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d4@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 4/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d5@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 5/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d6@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 6/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d7@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 7/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d8@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 8/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-cny-2027-d9@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:[China Holiday] Spring Festival (Chinese New Year) (Day 9/9)
+DESCRIPTION:9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures\; Jan 31 & Feb 14 are official make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-makeup-2027-02-14@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:[China Make-Up Workday] Adjusted Workday (Spring Festival)
+DESCRIPTION:Official China State Council adjusted working weekend (Tiàoxiū). Banks\, offices\, and normal weekday commute apply. https://lunarli.com/china-public-holidays-2027
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-qingming-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:[China Holiday] Qingming Festival (Tomb-Sweeping Day) (Day 1/3)
+DESCRIPTION:3-day spring weekend (no make-up day). Scenic parks and short-haul trains get busy.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-qingming-2027-d2@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:[China Holiday] Qingming Festival (Tomb-Sweeping Day) (Day 2/3)
+DESCRIPTION:3-day spring weekend (no make-up day). Scenic parks and short-haul trains get busy.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-qingming-2027-d3@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:[China Holiday] Qingming Festival (Tomb-Sweeping Day) (Day 3/3)
+DESCRIPTION:3-day spring weekend (no make-up day). Scenic parks and short-haul trains get busy.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-labor-day-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[China Holiday] Labor Day Holiday (Day 1/5)
+DESCRIPTION:5-day major domestic travel surge — book high-speed trains & hotels 2+ weeks ahead. May 8 (Sat) is a make-up workday.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-labor-day-2027-d2@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:[China Holiday] Labor Day Holiday (Day 2/5)
+DESCRIPTION:5-day major domestic travel surge — book high-speed trains & hotels 2+ weeks ahead. May 8 (Sat) is a make-up workday.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-labor-day-2027-d3@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:[China Holiday] Labor Day Holiday (Day 3/5)
+DESCRIPTION:5-day major domestic travel surge — book high-speed trains & hotels 2+ weeks ahead. May 8 (Sat) is a make-up workday.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-labor-day-2027-d4@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:[China Holiday] Labor Day Holiday (Day 4/5)
+DESCRIPTION:5-day major domestic travel surge — book high-speed trains & hotels 2+ weeks ahead. May 8 (Sat) is a make-up workday.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-labor-day-2027-d5@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:[China Holiday] Labor Day Holiday (Day 5/5)
+DESCRIPTION:5-day major domestic travel surge — book high-speed trains & hotels 2+ weeks ahead. May 8 (Sat) is a make-up workday.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-makeup-2027-05-08@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:[China Make-Up Workday] Adjusted Workday (Labor Day)
+DESCRIPTION:Official China State Council adjusted working weekend (Tiàoxiū). Banks\, offices\, and normal weekday commute apply. https://lunarli.com/china-public-holidays-2027
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-dragon-boat-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:[China Holiday] Dragon Boat Festival (Day 1/1)
+DESCRIPTION:Single midweek day off (Wed\, no make-up day). Great chance to watch dragon boat races without Golden Week crowds.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-mid-autumn-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:[China Holiday] Mid-Autumn Festival (Day 1/1)
+DESCRIPTION:Single midweek day off (Wed\, no make-up day). Pleasant autumn weather and lantern/mooncake festivities.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-makeup-2027-09-26@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:[China Make-Up Workday] Adjusted Workday (National Day)
+DESCRIPTION:Official China State Council adjusted working weekend (Tiàoxiū). Banks\, offices\, and normal weekday commute apply. https://lunarli.com/china-public-holidays-2027
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d1@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 1/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d2@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 2/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d3@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 3/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d4@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 4/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d5@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 5/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d6@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 6/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hol-national-day-2027-d7@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:[China Holiday] National Day (Golden Week) (Day 7/7)
+DESCRIPTION:Peak 7-day Golden Week nationwide — top attractions (Great Wall\, Forbidden City\, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays.
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-makeup-2027-10-09@lunarli.com
+DTSTAMP:20261207T120233Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:[China Make-Up Workday] Adjusted Workday (National Day)
+DESCRIPTION:Official China State Council adjusted working weekend (Tiàoxiū). Banks\, offices\, and normal weekday commute apply. https://lunarli.com/china-public-holidays-2027
+URL:https://lunarli.com/
+END:VEVENT
+END:VCALENDAR
