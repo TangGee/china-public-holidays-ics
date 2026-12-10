@@ -4,6 +4,8 @@ Official 2027 China State Council public holiday schedule, **all 5 swapped weeke
 
 Maintained by **[Lunarli Chinese Perpetual Calendar](https://lunarli.com/)** — featuring an interactive **[2027 China Public Holidays, Trip Crowd Checker & Real Business Days Calculator](https://lunarli.com/china-public-holidays-2027)**.
 
+📖 **Open API  Feed Documentation Site**: [https://tanggee.github.io/china-public-holidays-ics/](https://tanggee.github.io/china-public-holidays-ics/)
+
 ---
 
 ## One-Click Calendar Subscriptions (`.ics`)
