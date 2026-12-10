@@ -41,13 +41,22 @@ On these 5 weekend dates, Chinese banks, offices, customs brokers, and governmen
 
 ---
 
-## Developer JSON Dataset (`data/china-2027-holidays.json`)
+## Live CORS-Enabled JSON API & Local Dataset
+
+Fetch the 2027 schedule directly from Lunarli's zero-auth, CORS-enabled CDN endpoint (`Access-Control-Allow-Origin: *`):
+
+```js
+const res = await fetch('https://lunarli.com/feeds/china-public-holidays-2027.json');
+const data = await res.json();
+
+console.log(data.holidays.length);       // 7 official 2027 holidays
+console.log(data.makeupWorkdays.length); // 5 swapped weekend workdays (tiaoxiu)
+```
+
+Or import the bundled dataset from this repository (`data/china-2027-holidays.json`):
 
 ```js
 import data from './data/china-2027-holidays.json' with { type: 'json' };
-
-console.log(data.holidays.length);       // 7 official holidays
-console.log(data.makeupWorkdays.length); // 5 swapped weekend workdays
 ```
 
 Includes:
@@ -63,9 +72,10 @@ Includes:
 - **[2027 China Public Holidays, Trip Crowd Checker & Business Days Calculator](https://lunarli.com/china-public-holidays-2027)**
 - **[East Asian Lunar Calendars Compared (China / TW / HK / SG / JP / KR / VN)](https://lunarli.com/east-asian-lunar-calendars)**
 - **[2027 CNY Auspicious Start-Work Dates (开工吉日)](https://lunarli.com/tools/start-work-2027)**
+- **[2027 Tai Sui (Grand Duke Jupiter) Clash Checker (犯太岁查询)](https://lunarli.com/tools/tai-sui-2027)**
 - **[Lunar-Gregorian Date Converter (1900–2100)](https://lunarli.com/tools/date-calculator)**
 - **[Free Embeddable Today's Lunar Date Widget](https://lunarli.com/tools/widget)**
-- Editions: [English](https://lunarli.com/) · [简体中文](https://lunarli.com/zh/) · [繁體中文](https://lunarli.com/zh-hant/) · [日本語](https://lunarli.com/ja/) · [한국어](https://lunarli.com/ko/)
+- Editions: [English](https://lunarli.com/) · [简体中文](https://lunarli.com/zh/) · [繁體中文](https://lunarli.com/zh-hant/) · [日本語 (2027中国祝日)](https://lunarli.com/ja/china-holidays-2027) · [한국어 (2027 중국 공휴일)](https://lunarli.com/ko/china-holidays-2027)
 
 ---
 
