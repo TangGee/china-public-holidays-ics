@@ -1,0 +1,55 @@
+{
+  "name": "china-holidays-tiaoxiu",
+  "version": "2027.1.0",
+  "description": "Zero-dependency Mainland China public holidays, swapped Tiaoxiu (调休) weekend make-up workdays, and real China business-day calculator for 2027.",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "china-holidays",
+    "china-public-holidays",
+    "tiaoxiu",
+    "chinese-new-year-2027",
+    "business-days",
+    "workdays",
+    "lunar-calendar",
+    "调休",
+    "法定节假日",
+    "工作日计算"
+  ],
+  "homepage": "https://lunarli.com/china-public-holidays-2027",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TangGee/china-public-holidays-ics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TangGee/china-public-holidays-ics/issues"
+  },
+  "author": "Lunarli (https://lunarli.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}
