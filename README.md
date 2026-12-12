@@ -69,14 +69,22 @@ Includes:
 
 ---
 
+## Zero-Dependency JavaScript / TypeScript Package (`packages/china-holidays-tiaoxiu`)
+
+Need `isChinaBusinessDay()`, `countChinaBusinessDays()`, or `addChinaBusinessDays()` in Node.js, Edge Workers, or frontend bundles? See [`packages/china-holidays-tiaoxiu`](./packages/china-holidays-tiaoxiu) (ESM + CommonJS + `.d.ts`).
+
+---
+
 ## Interactive Web Tools (Free & Ad-Free)
 
 - **[2027 China Public Holidays, Trip Crowd Checker & Business Days Calculator](https://lunarli.com/china-public-holidays-2027)**
+- **[Chinese Zodiac Sign & Element Calculator (Dual CNY & Lichun)](https://lunarli.com/tools/chinese-zodiac)**
 - **[East Asian Lunar Calendars Compared (China / TW / HK / SG / JP / KR / VN)](https://lunarli.com/east-asian-lunar-calendars)**
 - **[2027 CNY Auspicious Start-Work Dates (开工吉日)](https://lunarli.com/tools/start-work-2027)**
 - **[2027 Tai Sui (Grand Duke Jupiter) Clash Checker (犯太岁查询)](https://lunarli.com/tools/tai-sui-2027)**
 - **[Lunar-Gregorian Date Converter (1900–2100)](https://lunarli.com/tools/date-calculator)**
-- **[Free Embeddable Today's Lunar Date Widget](https://lunarli.com/tools/widget)**
+- **[Free Embeddable Today's Lunar & China Working Status Widgets](https://lunarli.com/tools/widget)** (`/embed/today` & `/embed/china-status`)
+- **[Complete 5-Language Site Directory (1,181 Pages)](https://lunarli.com/directory)**
 - Editions: [English](https://lunarli.com/) · [简体中文](https://lunarli.com/zh/) · [繁體中文](https://lunarli.com/zh-hant/) · [日本語 (2027中国祝日)](https://lunarli.com/ja/china-holidays-2027) · [한국어 (2027 중국 공휴일)](https://lunarli.com/ko/china-holidays-2027)
 
 ---
