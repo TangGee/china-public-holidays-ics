@@ -18,6 +18,9 @@ Subscribe in **Apple Calendar**, **Google Calendar**, **Outlook**, or **Thunderb
 | **2027 Chinese Traditional Festivals** | `https://lunarli.com/feeds/chinese-festivals-2027.ics` | Chinese New Year, Lantern, Qingming, Dragon Boat, Qixi, Mid-Autumn, Double Ninth, Laba, etc. |
 | **2027 Chinese 24 Solar Terms (二十四节气)** | `https://lunarli.com/feeds/solar-terms-2027.ics` | All 24 astronomical solar terms (Lichun Feb 4, Dongzhi Dec 22, etc.) |
 | **2027 Lunar 1st & 15th Days (初一 / 十五)** | `https://lunarli.com/feeds/lunar-1st-15th-2027.ics` | All 25 lunar new-moon & full-moon observance dates |
+| **2026–2030 Japan Super Lucky Kaiun Days (5-Year)** | `https://lunarli.com/feeds/japan-kaiun-2026-2030.ics` | 5-year rolling Tenshanichi (天赦日), Super Lucky overlaps & Tsuchinoto-Mi |
+| **2026–2030 Korea Son-eomneun-nal Moving Days (5-Year)** | `https://lunarli.com/feeds/korea-son-eomneun-nal-2026-2030.ics` | 5-year rolling Korean moving & wedding lucky days (손없는 날) |
+| **All 10 `.ics / webcal://` Feeds Hub** | [`https://lunarli.com/ics-feeds`](https://lunarli.com/ics-feeds) | Complete 5-locale 1-click Apple/Google/Outlook subscription center |
 
 ---
 
@@ -83,8 +86,11 @@ Need `isChinaBusinessDay()`, `countChinaBusinessDays()`, or `addChinaBusinessDay
 - **[2027 CNY Auspicious Start-Work Dates (开工吉日)](https://lunarli.com/tools/start-work-2027)**
 - **[2027 Tai Sui (Grand Duke Jupiter) Clash Checker (犯太岁查询)](https://lunarli.com/tools/tai-sui-2027)**
 - **[Lunar-Gregorian Date Converter (1900–2100)](https://lunarli.com/tools/date-calculator)**
+- **[Free .ics & webcal:// Calendar Subscription Hub (10 Feeds)](https://lunarli.com/ics-feeds)**
+- **[Free Dual-Person BaZi Compatibility & Couple Synastry](https://lunarli.com/tools/bazi-compatibility)** ([한국어 무료 사주 궁합](https://lunarli.com/ko/tools/bazi-compatibility))
+- **[2027 Kyusei Kigaku (Nine-Star Ki / 九星気学) Lucky Directions](https://lunarli.com/ja/kyusei-kigaku-2027)**
 - **[Free Embeddable Today's Lunar & China Working Status Widgets](https://lunarli.com/tools/widget)** (`/embed/today` & `/embed/china-status`)
-- **[Complete 5-Language Site Directory (1,181 Pages)](https://lunarli.com/directory)**
+- **[Complete 5-Language Site Directory (1,251 Pages)](https://lunarli.com/directory)**
 - Editions: [English](https://lunarli.com/) · [简体中文](https://lunarli.com/zh/) · [繁體中文](https://lunarli.com/zh-hant/) · [日本語 (2027中国祝日)](https://lunarli.com/ja/china-holidays-2027) · [한국어 (2027 중국 공휴일)](https://lunarli.com/ko/china-holidays-2027)
 
 ---
