@@ -1,0 +1,148 @@
+{
+  "year": 2027,
+  "country": "CN",
+  "zodiacYear": "丁未 (Fire Goat)",
+  "source": "General Office of the State Council of China (2027 Official Schedule)",
+  "license": "MIT",
+  "homepage": "https://lunarli.com/china-public-holidays-2027",
+  "icsFeed": "https://lunarli.com/feeds/china-public-holidays-2027.ics",
+  "repository": "https://github.com/TangGee/china-public-holidays-ics",
+  "holidays": [
+    {
+      "id": "new-year-2027",
+      "nameEn": "New Year's Day",
+      "nameZh": "元旦",
+      "nameTw": "元旦",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "days": 3,
+      "makeupWorkdays": [],
+      "crowdLevel": "moderate",
+      "leaveTipZh": "连休3天无需调休，1月4-8日请5天年假可连休10天。",
+      "leaveTipEn": "3-day long weekend with no make-up workday. Moderate city tourism."
+    },
+    {
+      "id": "cny-2027",
+      "nameEn": "Spring Festival (Chinese New Year)",
+      "nameZh": "春节",
+      "nameTw": "春節",
+      "start": "2027-02-05",
+      "end": "2027-02-13",
+      "days": 9,
+      "makeupWorkdays": [
+        "2027-01-31",
+        "2027-02-14"
+      ],
+      "crowdLevel": "extreme",
+      "leaveTipZh": "除夕（2月5日）至正月初八连休9天！1月31日(周日)、2月14日(周日)补班。",
+      "leaveTipEn": "9-day official break (CNY Eve Feb 5 to Feb 13). Expect Chunyun peak rail/air rush & widespread factory/shop closures; Jan 31 & Feb 14 are official make-up workdays."
+    },
+    {
+      "id": "qingming-2027",
+      "nameEn": "Qingming Festival (Tomb-Sweeping Day)",
+      "nameZh": "清明节",
+      "nameTw": "清明節",
+      "start": "2027-04-03",
+      "end": "2027-04-05",
+      "days": 3,
+      "makeupWorkdays": [],
+      "crowdLevel": "moderate",
+      "leaveTipZh": "周六至周一连休3天，无需调休。春季赏花与扫墓短途游高峰。",
+      "leaveTipEn": "3-day spring weekend (no make-up day). Scenic parks and short-haul trains get busy."
+    },
+    {
+      "id": "labor-day-2027",
+      "nameEn": "Labor Day Holiday",
+      "nameZh": "劳动节",
+      "nameTw": "勞動節",
+      "start": "2027-05-01",
+      "end": "2027-05-05",
+      "days": 5,
+      "makeupWorkdays": [
+        "2027-05-08"
+      ],
+      "crowdLevel": "extreme",
+      "leaveTipZh": "连休5天，5月8日(周六)补班；5月6-7日请2天年假可拼出8天超长假。",
+      "leaveTipEn": "5-day major domestic travel surge — book high-speed trains & hotels 2+ weeks ahead. May 8 (Sat) is a make-up workday."
+    },
+    {
+      "id": "dragon-boat-2027",
+      "nameEn": "Dragon Boat Festival",
+      "nameZh": "端午节",
+      "nameTw": "端午節",
+      "start": "2027-06-09",
+      "end": "2027-06-09",
+      "days": 1,
+      "makeupWorkdays": [],
+      "crowdLevel": "low",
+      "leaveTipZh": "周三单休1天不调休，适合6月10-11日请2天拼5天短假。",
+      "leaveTipEn": "Single midweek day off (Wed, no make-up day). Great chance to watch dragon boat races without Golden Week crowds."
+    },
+    {
+      "id": "mid-autumn-2027",
+      "nameEn": "Mid-Autumn Festival",
+      "nameZh": "中秋节",
+      "nameTw": "中秋節",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "days": 1,
+      "makeupWorkdays": [],
+      "crowdLevel": "low",
+      "leaveTipZh": "周三单休1天不调休，9月16-17日请2天可拼5天秋游假。",
+      "leaveTipEn": "Single midweek day off (Wed, no make-up day). Pleasant autumn weather and lantern/mooncake festivities."
+    },
+    {
+      "id": "national-day-2027",
+      "nameEn": "National Day (Golden Week)",
+      "nameZh": "国庆节（黄金周）",
+      "nameTw": "國慶節（黃金週）",
+      "start": "2027-10-01",
+      "end": "2027-10-07",
+      "days": 7,
+      "makeupWorkdays": [
+        "2027-09-26",
+        "2027-10-09"
+      ],
+      "crowdLevel": "extreme",
+      "leaveTipZh": "连休7天，9月26日(周日)、10月9日(周六)补班；10月8日请1天+10月9日补班可灵活安排。",
+      "leaveTipEn": "Peak 7-day Golden Week nationwide — top attractions (Great Wall, Forbidden City, West Lake) hit maximum capacity. Sep 26 & Oct 9 are make-up workdays."
+    }
+  ],
+  "makeupWorkdays": [
+    {
+      "date": "2027-01-31",
+      "weekdayEn": "Sunday",
+      "weekdayZh": "周日",
+      "forHolidayEn": "Spring Festival",
+      "forHolidayZh": "春节调休"
+    },
+    {
+      "date": "2027-02-14",
+      "weekdayEn": "Sunday",
+      "weekdayZh": "周日",
+      "forHolidayEn": "Spring Festival",
+      "forHolidayZh": "春节调休"
+    },
+    {
+      "date": "2027-05-08",
+      "weekdayEn": "Saturday",
+      "weekdayZh": "周六",
+      "forHolidayEn": "Labor Day",
+      "forHolidayZh": "劳动节调休"
+    },
+    {
+      "date": "2027-09-26",
+      "weekdayEn": "Sunday",
+      "weekdayZh": "周日",
+      "forHolidayEn": "National Day",
+      "forHolidayZh": "国庆节调休"
+    },
+    {
+      "date": "2027-10-09",
+      "weekdayEn": "Saturday",
+      "weekdayZh": "周六",
+      "forHolidayEn": "National Day",
+      "forHolidayZh": "国庆节调休"
+    }
+  ]
+}

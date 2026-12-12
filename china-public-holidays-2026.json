@@ -1,0 +1,127 @@
+{
+  "year": 2026,
+  "country": "CN",
+  "zodiacYear": "丙午 (Fire Horse)",
+  "source": "General Office of the State Council of China (2026 Official Schedule)",
+  "license": "MIT",
+  "homepage": "https://lunarli.com/year-of-fire-horse-2026",
+  "holidays": [
+    {
+      "id": "new-year-2026",
+      "nameEn": "New Year's Day",
+      "nameZh": "元旦",
+      "start": "2026-01-01",
+      "end": "2026-01-03",
+      "days": 3,
+      "makeupWorkdays": [
+        "2026-01-04"
+      ]
+    },
+    {
+      "id": "cny-2026",
+      "nameEn": "Spring Festival (Chinese New Year)",
+      "nameZh": "春节",
+      "start": "2026-02-15",
+      "end": "2026-02-23",
+      "days": 9,
+      "makeupWorkdays": [
+        "2026-02-14",
+        "2026-02-28"
+      ]
+    },
+    {
+      "id": "qingming-2026",
+      "nameEn": "Qingming Festival",
+      "nameZh": "清明节",
+      "start": "2026-04-04",
+      "end": "2026-04-06",
+      "days": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "id": "labor-day-2026",
+      "nameEn": "Labor Day",
+      "nameZh": "劳动节",
+      "start": "2026-05-01",
+      "end": "2026-05-05",
+      "days": 5,
+      "makeupWorkdays": [
+        "2026-05-09"
+      ]
+    },
+    {
+      "id": "dragon-boat-2026",
+      "nameEn": "Dragon Boat Festival",
+      "nameZh": "端午节",
+      "start": "2026-06-19",
+      "end": "2026-06-21",
+      "days": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "id": "mid-autumn-2026",
+      "nameEn": "Mid-Autumn Festival",
+      "nameZh": "中秋节",
+      "start": "2026-09-25",
+      "end": "2026-09-27",
+      "days": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "id": "national-day-2026",
+      "nameEn": "National Day Golden Week",
+      "nameZh": "国庆节",
+      "start": "2026-10-01",
+      "end": "2026-10-07",
+      "days": 7,
+      "makeupWorkdays": [
+        "2026-09-20",
+        "2026-10-10"
+      ]
+    }
+  ],
+  "makeupWorkdays": [
+    {
+      "date": "2026-01-04",
+      "weekdayEn": "Sunday",
+      "forHolidayId": "new-year-2026",
+      "forHolidayEn": "New Year's Day",
+      "forHolidayZh": "元旦"
+    },
+    {
+      "date": "2026-02-14",
+      "weekdayEn": "Saturday",
+      "forHolidayId": "cny-2026",
+      "forHolidayEn": "Spring Festival",
+      "forHolidayZh": "春节"
+    },
+    {
+      "date": "2026-02-28",
+      "weekdayEn": "Saturday",
+      "forHolidayId": "cny-2026",
+      "forHolidayEn": "Spring Festival",
+      "forHolidayZh": "春节"
+    },
+    {
+      "date": "2026-05-09",
+      "weekdayEn": "Saturday",
+      "forHolidayId": "labor-day-2026",
+      "forHolidayEn": "Labor Day",
+      "forHolidayZh": "劳动节"
+    },
+    {
+      "date": "2026-09-20",
+      "weekdayEn": "Sunday",
+      "forHolidayId": "national-day-2026",
+      "forHolidayEn": "National Day",
+      "forHolidayZh": "国庆节"
+    },
+    {
+      "date": "2026-10-10",
+      "weekdayEn": "Saturday",
+      "forHolidayId": "national-day-2026",
+      "forHolidayEn": "National Day",
+      "forHolidayZh": "国庆节"
+    }
+  ]
+}

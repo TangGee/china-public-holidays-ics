@@ -1,0 +1,918 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lunarli//Chinese Perpetual Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026–2030 Chinese Traditional Festivals (5-Year Rolling) — Lunarli
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:festival-2026-1-26-12-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:Laba Festival (腊八节)
+DESCRIPTION:Traditional Chinese Festival (乙巳蛇年 腊月初八). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laba Festival (腊八节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-2-10-12-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:Little New Year (North) (北方小年)
+DESCRIPTION:Traditional Chinese Festival (乙巳蛇年 腊月廿三). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (North) (北方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-2-11-12-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:Little New Year (South) (南方小年)
+DESCRIPTION:Traditional Chinese Festival (乙巳蛇年 腊月廿四). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (South) (南方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-2-16-12-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Chinese New Year's Eve (除夕)
+DESCRIPTION:Traditional Chinese Festival (乙巳蛇年 腊月廿九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year's Eve (除夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-2-17-1-1@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Chinese New Year (春节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 正月初一). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year (春节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-3-3-1-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Lantern Festival (元宵节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 正月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lantern Festival (元宵节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-3-20-2-2@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Dragon Raises Its Head (龙抬头)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 二月初二). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Raises Its Head (龙抬头)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-qingming@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Qingming Festival (清明节)
+DESCRIPTION:Traditional Tomb-Sweeping Day & 5th Solar Term. Details at https://lunarli.com/festival/qingming-festival
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qingming Festival (清明节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-6-19-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Dragon Boat Festival (端午节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 五月初五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Boat Festival (端午节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-8-19-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:Qixi Festival (Chinese Valentine's Day) (七夕)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 七月初七). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qixi Festival (Chinese Valentine's Day) (七夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-8-27-7-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Ghost Festival (中元节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 七月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghost Festival (中元节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-9-25-8-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:Mid-Autumn Festival (中秋节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 八月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mid-Autumn Festival (中秋节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2026-10-18-9-9@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Double Ninth Festival (重阳节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 九月初九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Double Ninth Festival (重阳节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-1-15-12-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Laba Festival (腊八节)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 腊月初八). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laba Festival (腊八节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-1-30-12-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Little New Year (North) (北方小年)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 腊月廿三). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (North) (北方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-1-31-12-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Little New Year (South) (南方小年)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 腊月廿四). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (South) (南方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-2-5-12-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Chinese New Year's Eve (除夕)
+DESCRIPTION:Traditional Chinese Festival (丙午马年 腊月廿九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year's Eve (除夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-2-6-1-1@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Chinese New Year (春节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 正月初一). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year (春节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-2-20-1-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Lantern Festival (元宵节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 正月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lantern Festival (元宵节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-3-9-2-2@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Dragon Raises Its Head (龙抬头)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 二月初二). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Raises Its Head (龙抬头)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-qingming@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Qingming Festival (清明节)
+DESCRIPTION:Traditional Tomb-Sweeping Day & 5th Solar Term. Details at https://lunarli.com/festival/qingming-festival
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qingming Festival (清明节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-6-9-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Dragon Boat Festival (端午节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 五月初五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Boat Festival (端午节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-8-8-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Qixi Festival (Chinese Valentine's Day) (七夕)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 七月初七). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qixi Festival (Chinese Valentine's Day) (七夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-8-16-7-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Ghost Festival (中元节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 七月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghost Festival (中元节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-9-15-8-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Mid-Autumn Festival (中秋节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 八月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mid-Autumn Festival (中秋节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2027-10-8-9-9@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Double Ninth Festival (重阳节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 九月初九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Double Ninth Festival (重阳节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-1-4-12-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Laba Festival (腊八节)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 腊月初八). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laba Festival (腊八节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-1-19-12-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Little New Year (North) (北方小年)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 腊月廿三). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (North) (北方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-1-20-12-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Little New Year (South) (南方小年)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 腊月廿四). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (South) (南方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-1-25-12-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Chinese New Year's Eve (除夕)
+DESCRIPTION:Traditional Chinese Festival (丁未羊年 腊月廿九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year's Eve (除夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-1-26-1-1@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Chinese New Year (春节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 正月初一). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year (春节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-2-9-1-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Lantern Festival (元宵节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 正月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lantern Festival (元宵节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-2-26-2-2@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Dragon Raises Its Head (龙抬头)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 二月初二). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Raises Its Head (龙抬头)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-qingming@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Qingming Festival (清明节)
+DESCRIPTION:Traditional Tomb-Sweeping Day & 5th Solar Term. Details at https://lunarli.com/festival/qingming-festival
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qingming Festival (清明节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-5-28-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:Dragon Boat Festival (端午节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 五月初五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Boat Festival (端午节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-8-26-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280826
+DTEND;VALUE=DATE:20280827
+SUMMARY:Qixi Festival (Chinese Valentine's Day) (七夕)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 七月初七). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qixi Festival (Chinese Valentine's Day) (七夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-9-3-7-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:Ghost Festival (中元节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 七月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghost Festival (中元节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-10-3-8-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Mid-Autumn Festival (中秋节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 八月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mid-Autumn Festival (中秋节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2028-10-26-9-9@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:Double Ninth Festival (重阳节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 九月初九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Double Ninth Festival (重阳节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-1-22-12-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+SUMMARY:Laba Festival (腊八节)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 腊月初八). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laba Festival (腊八节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-2-6-12-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
+SUMMARY:Little New Year (North) (北方小年)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 腊月廿三). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (North) (北方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-2-7-12-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290207
+DTEND;VALUE=DATE:20290208
+SUMMARY:Little New Year (South) (南方小年)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 腊月廿四). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (South) (南方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-2-12-12-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:Chinese New Year's Eve (除夕)
+DESCRIPTION:Traditional Chinese Festival (戊申猴年 腊月廿九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year's Eve (除夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-2-13-1-1@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:Chinese New Year (春节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 正月初一). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year (春节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-2-27-1-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:Lantern Festival (元宵节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 正月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lantern Festival (元宵节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-3-16-2-2@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290316
+DTEND;VALUE=DATE:20290317
+SUMMARY:Dragon Raises Its Head (龙抬头)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 二月初二). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Raises Its Head (龙抬头)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-qingming@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290404
+DTEND;VALUE=DATE:20290405
+SUMMARY:Qingming Festival (清明节)
+DESCRIPTION:Traditional Tomb-Sweeping Day & 5th Solar Term. Details at https://lunarli.com/festival/qingming-festival
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qingming Festival (清明节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-6-16-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290616
+DTEND;VALUE=DATE:20290617
+SUMMARY:Dragon Boat Festival (端午节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 五月初五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Boat Festival (端午节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-8-16-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290816
+DTEND;VALUE=DATE:20290817
+SUMMARY:Qixi Festival (Chinese Valentine's Day) (七夕)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 七月初七). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qixi Festival (Chinese Valentine's Day) (七夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-8-24-7-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:Ghost Festival (中元节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 七月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghost Festival (中元节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-9-22-8-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:Mid-Autumn Festival (中秋节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 八月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mid-Autumn Festival (中秋节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2029-10-16-9-9@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:Double Ninth Festival (重阳节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 九月初九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Double Ninth Festival (重阳节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-1-11-12-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300111
+DTEND;VALUE=DATE:20300112
+SUMMARY:Laba Festival (腊八节)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 腊月初八). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laba Festival (腊八节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-1-26-12-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300126
+DTEND;VALUE=DATE:20300127
+SUMMARY:Little New Year (North) (北方小年)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 腊月廿三). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (North) (北方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-1-27-12-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300127
+DTEND;VALUE=DATE:20300128
+SUMMARY:Little New Year (South) (南方小年)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 腊月廿四). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Little New Year (South) (南方小年)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-2-2-12-30@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300202
+DTEND;VALUE=DATE:20300203
+SUMMARY:Chinese New Year's Eve (除夕)
+DESCRIPTION:Traditional Chinese Festival (己酉鸡年 腊月三十). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year's Eve (除夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-2-3-1-1@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300203
+DTEND;VALUE=DATE:20300204
+SUMMARY:Chinese New Year (春节)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 正月初一). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chinese New Year (春节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-2-17-1-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300217
+DTEND;VALUE=DATE:20300218
+SUMMARY:Lantern Festival (元宵节)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 正月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lantern Festival (元宵节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-3-5-2-2@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:Dragon Raises Its Head (龙抬头)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 二月初二). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Raises Its Head (龙抬头)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-qingming@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300405
+DTEND;VALUE=DATE:20300406
+SUMMARY:Qingming Festival (清明节)
+DESCRIPTION:Traditional Tomb-Sweeping Day & 5th Solar Term. Details at https://lunarli.com/festival/qingming-festival
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qingming Festival (清明节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-6-5-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300605
+DTEND;VALUE=DATE:20300606
+SUMMARY:Dragon Boat Festival (端午节)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 五月初五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dragon Boat Festival (端午节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-8-5-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300805
+DTEND;VALUE=DATE:20300806
+SUMMARY:Qixi Festival (Chinese Valentine's Day) (七夕)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 七月初七). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Qixi Festival (Chinese Valentine's Day) (七夕)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-8-13-7-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300813
+DTEND;VALUE=DATE:20300814
+SUMMARY:Ghost Festival (中元节)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 七月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghost Festival (中元节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-9-12-8-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300912
+DTEND;VALUE=DATE:20300913
+SUMMARY:Mid-Autumn Festival (中秋节)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 八月十五). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mid-Autumn Festival (中秋节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-2030-10-5-9-9@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301005
+DTEND;VALUE=DATE:20301006
+SUMMARY:Double Ninth Festival (重阳节)
+DESCRIPTION:Traditional Chinese Festival (庚戌狗年 九月初九). Details at https://lunarli.com/
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Double Ninth Festival (重阳节)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

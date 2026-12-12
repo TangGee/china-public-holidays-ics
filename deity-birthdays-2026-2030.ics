@@ -1,0 +1,1688 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lunarli//Chinese Perpetual Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026–2030 神明聖誕與拜拜行事曆 (Deity Birthdays 5-Year Feed) — Lunarli
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:deity-tudigong-weiya-2026-02-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+DESCRIPTION:農曆腊月十六｜祈福重點：商家與上班族叩謝土地公一整年庇佑財源廣進，同步祭拜地基主保家宅安寧｜吉時：上午 08:00–15:00（地基主宜午後祭拜）｜供品建議：刈包（外型似錢包夾滿財富）、潤餅、麻糬、花生、三牲、四果、清茶美酒｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-sending-gods-qingtun-2026-02-11@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+DESCRIPTION:農曆腊月廿四｜祈福重點：恭送眾神回天庭稟報吉言，送神後才可移動神像與香爐「清屯」除舊佈新！｜吉時：清晨 05:00–09:00（「送神早」越早越吉，拜完清屯）｜供品建議：麥芽糖、甜湯圓、發糕（讓灶神嘴甜說好話）、鮮花、五果、清茶三杯（「送神早」宜清晨祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-maitreya-new-year-2026-02-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:🙏 新春祈福・彌勒尊佛聖誕
+DESCRIPTION:農曆正月初一｜祈福重點：開春納福、闔家平安｜吉時：子時開正至上午 11:00 前｜供品建議：鮮花、清茶、五果（橘子/蘋果/鳳梨）、發糕、年糕（佛前宜素果齋品，忌葷食）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 新春祈福・彌勒尊佛聖誕
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-welcoming-gods-2026-02-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:🙏 接神日（恭迎灶神與諸神返民間）
+DESCRIPTION:農曆正月初四｜祈福重點：迎神駐宅、家宅興旺｜吉時：下午 13:00–17:00（送神早、接神晚）｜供品建議：甜湯圓、發糕、三牲或素果、甜茶三杯（「送神早、接神晚」，宜午後祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 接神日（恭迎灶神與諸神返民間）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-god-of-wealth-cny5-2026-02-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:🙏 五路財神聖誕（初五迎財神・開工開市）
+DESCRIPTION:農曆正月初五｜祈福重點：招財進寶、公司開工大吉｜吉時：清晨 05:00–11:00（辰巳吉時）｜供品建議：香蕉、李子、梨子、鳳梨（「招你來旺」）、發糕、甜點糖果（忌拜蘋果「貧」與蓮霧「空心」）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 五路財神聖誕（初五迎財神・開工開市）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-jade-emperor-2026-02-25@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+DESCRIPTION:農曆正月初九｜祈福重點：全年最大祈福日、消災賜福、補運｜吉時：初八晚 23:00（子時）至初九上午 07:00｜供品建議：頂桌全素（鮮花、清茶三杯、五果、六齋：金針/木耳/香菇/冬粉/紅棗/桂圓、麵線、紅龜粿），沐浴淨身朝天祭拜｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-shangyuan-tianguan-2026-03-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+DESCRIPTION:農曆正月十五｜祈福重點：天官賜福、年初補財庫首選吉日｜吉時：子時或上午 07:00–11:00｜供品建議：元宵湯圓三碗、鮮花、五果、壽麵、紅龜粿、清茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-touya-2026-03-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+DESCRIPTION:農曆二月初二｜祈福重點：正財事業、店面生意、房產安穩｜吉時：上午 07:00–13:00｜供品建議：麻糬（黏錢）、帶殼花生（好事發生）、酒水三杯、三牲、四季鮮果、發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-wenchang-dijun-2026-03-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+DESCRIPTION:農曆二月初三｜祈福重點：金榜題名、考公考證、職場升遷、文思泉湧｜吉時：上午 07:00–11:00（辰巳文昌吉時）｜供品建議：青蔥（聰明）、芹菜（勤學）、白蘿蔔（好彩頭）、竹筍（節節高升）、粽子或發糕（包中），可帶准考證影本過香爐（忌拜鴨蛋、丸子、烏龍茶）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-birthday-2026-04-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+DESCRIPTION:農曆二月十九｜祈福重點：消災解厄、身心健康、求子平安（香港另有「觀音開庫」正月廿六習俗）｜吉時：上午 06:00–11:00（宜早齋茹素）｜供品建議：全素供品：蘭花或蓮花、清茶三杯、素果五樣、壽桃、素壽麵（嚴忌葷食與酒類，當日宜茹素行善）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xuantian-shangdi-2026-04-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+DESCRIPTION:農曆三月初三｜祈福重點：斬妖除厄、事業破局、出入平安｜吉時：上午 07:00–11:00｜供品建議：鮮花、素果、壽麵、壽桃、清茶（玄天上帝廟多忌拜紅龜粿與麵龜，因聖像腳踏龜蛇，改用壽桃發糕最敬重）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-baosheng-wucaishen-2026-05-01@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+DESCRIPTION:農曆三月十五｜祈福重點：保生大帝祈求病癒健康；武財神祈求業務業績、投資正偏財與補財庫｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、清茶或美酒（注意：武財神玄壇真君忌拜豬肉，若備葷牲宜用雞魚替代或全用素果甜點！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhusheng-niangniang-2026-05-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+DESCRIPTION:農曆三月二十｜祈福重點：備孕求好孕（換花求子）、孕期順產、孩童平安長大｜吉時：上午 08:00–12:00｜供品建議：百合或紅白鮮花（求女紅花、求男白花）、紅棗、花生、桂圓、瓜子（「早生貴子」）、壽麵、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-mazu-birthday-2026-05-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+DESCRIPTION:農曆三月廿三｜祈福重點：台灣、港澳、閩粵與東南亞最盛大女神慶典：祈求出入平安、外貿航運順遂、闔家康泰｜吉時：上午 07:00–11:00｜供品建議：鮮花一對、清茶三杯、五果、壽麵（麵線）、壽桃、發糕、紅龜粿｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-buddha-birthday-2026-05-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+DESCRIPTION:農曆四月初八｜祈福重點：浴佛淨心、消業增福慧（香港法定公眾假期、長洲太平清醮同日）｜吉時：上午 06:00–12:00｜供品建議：香花、清淨水、素果、素齋點心（全天宜茹素、參與寺院浴佛祈福）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-chenghuang-guanping-2026-06-27@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+DESCRIPTION:農曆五月十三｜祈福重點：化解口舌官非、小人退散、地方商業平安（大稻埕迎城隍盛典）｜吉時：上午 08:00–13:00｜供品建議：鮮花、五果、糕餅、清茶三杯、壽麵｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-enlightenment-2026-08-01@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+DESCRIPTION:農曆六月十九｜祈福重點：祈求貴人扶持、心願圓滿、化險為夷｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃與壽麵（忌葷腥酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guansheng-dijun-2026-08-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+DESCRIPTION:農曆六月廿四｜祈福重點：企業商號最重視之武財神誕：祈求業績長紅、合夥守信、貴人相挺、鎮宅辟邪｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、熟三牲或素品、好茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-qixi-qiniangma-kuixing-2026-08-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+DESCRIPTION:農曆七月初七｜祈福重點：拜月老/七娘媽求正緣與護佑孩童平安；考生拜魁星爺求「獨佔鰲頭」｜吉時：下午 15:00–18:30（申酉吉時）｜供品建議：油飯、麻油雞、圓仔花、雞冠花、軟粿、胭脂水粉（拜七娘媽宜於午後黃昏祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhongyuan-diguan-2026-08-27@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+DESCRIPTION:農曆七月十五｜祈福重點：上午拜地官大帝祈求赦罪解厄與年中補財庫；下午祭祖與戶外中元普渡好兄弟｜吉時：拜地官上午 07:00–11:00；普渡下午 13:30–17:00｜供品建議：上午拜地官備清茶五果壽麵；下午普渡於門外備三牲、餅乾泡麵罐頭、臉盆毛巾（普渡忌拜香蕉李子梨子「招你來」！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-midautumn-tudigong-yuelao-2026-09-25@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+DESCRIPTION:農曆八月十五｜祈福重點：全年最強求姻緣正緣吉日（月老生日）＋下半年財運豐收謝神（秋祭土地公）｜吉時：上午 09:00–17:00（賞月拜月可於晚間）｜供品建議：拜月老：月餅、甜巧克力/喜糖、紅棗枸杞、鮮花（成雙成對，忌帶傘入場）；拜土地公：月餅、柚子、麻糬、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-nezha-doumu-chongyang-2026-10-18@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+DESCRIPTION:農曆九月初九｜祈福重點：斗母元君護佑元辰光彩與長輩健康長壽；三太子護佑運輸物流、業務跑單與孩童平安｜吉時：上午 07:00–12:00｜供品建議：重陽糕、菊花茶、五果、壽麵；拜三太子可備甜餅乾、糖果汽水等童趣點心｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-renunciation-2026-10-28@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+DESCRIPTION:農曆九月十九｜祈福重點：年末靜心祈福、消災延壽、家庭和睦（三大觀音誕之一）｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃、素齋（忌葷食酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xiayuan-shuiguan-2026-11-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+DESCRIPTION:農曆十月十五｜祈福重點：三官大帝壓軸吉日：「水官解厄」化解本年阻滯，為來年提前鋪路補運｜吉時：上午 07:00–11:00｜供品建議：鮮花、清茶三杯、五果（龍眼乾、柑橘等）、壽麵、紅龜粿或發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-weiya-2027-01-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+DESCRIPTION:農曆腊月十六｜祈福重點：商家與上班族叩謝土地公一整年庇佑財源廣進，同步祭拜地基主保家宅安寧｜吉時：上午 08:00–15:00（地基主宜午後祭拜）｜供品建議：刈包（外型似錢包夾滿財富）、潤餅、麻糬、花生、三牲、四果、清茶美酒｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-sending-gods-qingtun-2027-01-31@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+DESCRIPTION:農曆腊月廿四｜祈福重點：恭送眾神回天庭稟報吉言，送神後才可移動神像與香爐「清屯」除舊佈新！｜吉時：清晨 05:00–09:00（「送神早」越早越吉，拜完清屯）｜供品建議：麥芽糖、甜湯圓、發糕（讓灶神嘴甜說好話）、鮮花、五果、清茶三杯（「送神早」宜清晨祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-maitreya-new-year-2027-02-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🙏 新春祈福・彌勒尊佛聖誕
+DESCRIPTION:農曆正月初一｜祈福重點：開春納福、闔家平安｜吉時：子時開正至上午 11:00 前｜供品建議：鮮花、清茶、五果（橘子/蘋果/鳳梨）、發糕、年糕（佛前宜素果齋品，忌葷食）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 新春祈福・彌勒尊佛聖誕
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-welcoming-gods-2027-02-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:🙏 接神日（恭迎灶神與諸神返民間）
+DESCRIPTION:農曆正月初四｜祈福重點：迎神駐宅、家宅興旺｜吉時：下午 13:00–17:00（送神早、接神晚）｜供品建議：甜湯圓、發糕、三牲或素果、甜茶三杯（「送神早、接神晚」，宜午後祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 接神日（恭迎灶神與諸神返民間）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-god-of-wealth-cny5-2027-02-10@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🙏 五路財神聖誕（初五迎財神・開工開市）
+DESCRIPTION:農曆正月初五｜祈福重點：招財進寶、公司開工大吉｜吉時：清晨 05:00–11:00（辰巳吉時）｜供品建議：香蕉、李子、梨子、鳳梨（「招你來旺」）、發糕、甜點糖果（忌拜蘋果「貧」與蓮霧「空心」）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 五路財神聖誕（初五迎財神・開工開市）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-jade-emperor-2027-02-14@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+DESCRIPTION:農曆正月初九｜祈福重點：全年最大祈福日、消災賜福、補運｜吉時：初八晚 23:00（子時）至初九上午 07:00｜供品建議：頂桌全素（鮮花、清茶三杯、五果、六齋：金針/木耳/香菇/冬粉/紅棗/桂圓、麵線、紅龜粿），沐浴淨身朝天祭拜｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-shangyuan-tianguan-2027-02-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+DESCRIPTION:農曆正月十五｜祈福重點：天官賜福、年初補財庫首選吉日｜吉時：子時或上午 07:00–11:00｜供品建議：元宵湯圓三碗、鮮花、五果、壽麵、紅龜粿、清茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-touya-2027-03-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+DESCRIPTION:農曆二月初二｜祈福重點：正財事業、店面生意、房產安穩｜吉時：上午 07:00–13:00｜供品建議：麻糬（黏錢）、帶殼花生（好事發生）、酒水三杯、三牲、四季鮮果、發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-wenchang-dijun-2027-03-10@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+DESCRIPTION:農曆二月初三｜祈福重點：金榜題名、考公考證、職場升遷、文思泉湧｜吉時：上午 07:00–11:00（辰巳文昌吉時）｜供品建議：青蔥（聰明）、芹菜（勤學）、白蘿蔔（好彩頭）、竹筍（節節高升）、粽子或發糕（包中），可帶准考證影本過香爐（忌拜鴨蛋、丸子、烏龍茶）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-birthday-2027-03-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+DESCRIPTION:農曆二月十九｜祈福重點：消災解厄、身心健康、求子平安（香港另有「觀音開庫」正月廿六習俗）｜吉時：上午 06:00–11:00（宜早齋茹素）｜供品建議：全素供品：蘭花或蓮花、清茶三杯、素果五樣、壽桃、素壽麵（嚴忌葷食與酒類，當日宜茹素行善）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xuantian-shangdi-2027-04-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+DESCRIPTION:農曆三月初三｜祈福重點：斬妖除厄、事業破局、出入平安｜吉時：上午 07:00–11:00｜供品建議：鮮花、素果、壽麵、壽桃、清茶（玄天上帝廟多忌拜紅龜粿與麵龜，因聖像腳踏龜蛇，改用壽桃發糕最敬重）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-baosheng-wucaishen-2027-04-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+DESCRIPTION:農曆三月十五｜祈福重點：保生大帝祈求病癒健康；武財神祈求業務業績、投資正偏財與補財庫｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、清茶或美酒（注意：武財神玄壇真君忌拜豬肉，若備葷牲宜用雞魚替代或全用素果甜點！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhusheng-niangniang-2027-04-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+DESCRIPTION:農曆三月二十｜祈福重點：備孕求好孕（換花求子）、孕期順產、孩童平安長大｜吉時：上午 08:00–12:00｜供品建議：百合或紅白鮮花（求女紅花、求男白花）、紅棗、花生、桂圓、瓜子（「早生貴子」）、壽麵、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-mazu-birthday-2027-04-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+DESCRIPTION:農曆三月廿三｜祈福重點：台灣、港澳、閩粵與東南亞最盛大女神慶典：祈求出入平安、外貿航運順遂、闔家康泰｜吉時：上午 07:00–11:00｜供品建議：鮮花一對、清茶三杯、五果、壽麵（麵線）、壽桃、發糕、紅龜粿｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-buddha-birthday-2027-05-13@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+DESCRIPTION:農曆四月初八｜祈福重點：浴佛淨心、消業增福慧（香港法定公眾假期、長洲太平清醮同日）｜吉時：上午 06:00–12:00｜供品建議：香花、清淨水、素果、素齋點心（全天宜茹素、參與寺院浴佛祈福）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-chenghuang-guanping-2027-06-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+DESCRIPTION:農曆五月十三｜祈福重點：化解口舌官非、小人退散、地方商業平安（大稻埕迎城隍盛典）｜吉時：上午 08:00–13:00｜供品建議：鮮花、五果、糕餅、清茶三杯、壽麵｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-enlightenment-2027-07-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+DESCRIPTION:農曆六月十九｜祈福重點：祈求貴人扶持、心願圓滿、化險為夷｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃與壽麵（忌葷腥酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guansheng-dijun-2027-07-27@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+DESCRIPTION:農曆六月廿四｜祈福重點：企業商號最重視之武財神誕：祈求業績長紅、合夥守信、貴人相挺、鎮宅辟邪｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、熟三牲或素品、好茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-qixi-qiniangma-kuixing-2027-08-08@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+DESCRIPTION:農曆七月初七｜祈福重點：拜月老/七娘媽求正緣與護佑孩童平安；考生拜魁星爺求「獨佔鰲頭」｜吉時：下午 15:00–18:30（申酉吉時）｜供品建議：油飯、麻油雞、圓仔花、雞冠花、軟粿、胭脂水粉（拜七娘媽宜於午後黃昏祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhongyuan-diguan-2027-08-16@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+DESCRIPTION:農曆七月十五｜祈福重點：上午拜地官大帝祈求赦罪解厄與年中補財庫；下午祭祖與戶外中元普渡好兄弟｜吉時：拜地官上午 07:00–11:00；普渡下午 13:30–17:00｜供品建議：上午拜地官備清茶五果壽麵；下午普渡於門外備三牲、餅乾泡麵罐頭、臉盆毛巾（普渡忌拜香蕉李子梨子「招你來」！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-midautumn-tudigong-yuelao-2027-09-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+DESCRIPTION:農曆八月十五｜祈福重點：全年最強求姻緣正緣吉日（月老生日）＋下半年財運豐收謝神（秋祭土地公）｜吉時：上午 09:00–17:00（賞月拜月可於晚間）｜供品建議：拜月老：月餅、甜巧克力/喜糖、紅棗枸杞、鮮花（成雙成對，忌帶傘入場）；拜土地公：月餅、柚子、麻糬、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-nezha-doumu-chongyang-2027-10-08@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+DESCRIPTION:農曆九月初九｜祈福重點：斗母元君護佑元辰光彩與長輩健康長壽；三太子護佑運輸物流、業務跑單與孩童平安｜吉時：上午 07:00–12:00｜供品建議：重陽糕、菊花茶、五果、壽麵；拜三太子可備甜餅乾、糖果汽水等童趣點心｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-renunciation-2027-10-18@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+DESCRIPTION:農曆九月十九｜祈福重點：年末靜心祈福、消災延壽、家庭和睦（三大觀音誕之一）｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃、素齋（忌葷食酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xiayuan-shuiguan-2027-11-12@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+DESCRIPTION:農曆十月十五｜祈福重點：三官大帝壓軸吉日：「水官解厄」化解本年阻滯，為來年提前鋪路補運｜吉時：上午 07:00–11:00｜供品建議：鮮花、清茶三杯、五果（龍眼乾、柑橘等）、壽麵、紅龜粿或發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-weiya-2028-01-12@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+DESCRIPTION:農曆腊月十六｜祈福重點：商家與上班族叩謝土地公一整年庇佑財源廣進，同步祭拜地基主保家宅安寧｜吉時：上午 08:00–15:00（地基主宜午後祭拜）｜供品建議：刈包（外型似錢包夾滿財富）、潤餅、麻糬、花生、三牲、四果、清茶美酒｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-sending-gods-qingtun-2028-01-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+DESCRIPTION:農曆腊月廿四｜祈福重點：恭送眾神回天庭稟報吉言，送神後才可移動神像與香爐「清屯」除舊佈新！｜吉時：清晨 05:00–09:00（「送神早」越早越吉，拜完清屯）｜供品建議：麥芽糖、甜湯圓、發糕（讓灶神嘴甜說好話）、鮮花、五果、清茶三杯（「送神早」宜清晨祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-maitreya-new-year-2028-01-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:🙏 新春祈福・彌勒尊佛聖誕
+DESCRIPTION:農曆正月初一｜祈福重點：開春納福、闔家平安｜吉時：子時開正至上午 11:00 前｜供品建議：鮮花、清茶、五果（橘子/蘋果/鳳梨）、發糕、年糕（佛前宜素果齋品，忌葷食）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 新春祈福・彌勒尊佛聖誕
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-welcoming-gods-2028-01-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:🙏 接神日（恭迎灶神與諸神返民間）
+DESCRIPTION:農曆正月初四｜祈福重點：迎神駐宅、家宅興旺｜吉時：下午 13:00–17:00（送神早、接神晚）｜供品建議：甜湯圓、發糕、三牲或素果、甜茶三杯（「送神早、接神晚」，宜午後祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 接神日（恭迎灶神與諸神返民間）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-god-of-wealth-cny5-2028-01-30@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+SUMMARY:🙏 五路財神聖誕（初五迎財神・開工開市）
+DESCRIPTION:農曆正月初五｜祈福重點：招財進寶、公司開工大吉｜吉時：清晨 05:00–11:00（辰巳吉時）｜供品建議：香蕉、李子、梨子、鳳梨（「招你來旺」）、發糕、甜點糖果（忌拜蘋果「貧」與蓮霧「空心」）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 五路財神聖誕（初五迎財神・開工開市）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-jade-emperor-2028-02-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+SUMMARY:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+DESCRIPTION:農曆正月初九｜祈福重點：全年最大祈福日、消災賜福、補運｜吉時：初八晚 23:00（子時）至初九上午 07:00｜供品建議：頂桌全素（鮮花、清茶三杯、五果、六齋：金針/木耳/香菇/冬粉/紅棗/桂圓、麵線、紅龜粿），沐浴淨身朝天祭拜｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-shangyuan-tianguan-2028-02-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+DESCRIPTION:農曆正月十五｜祈福重點：天官賜福、年初補財庫首選吉日｜吉時：子時或上午 07:00–11:00｜供品建議：元宵湯圓三碗、鮮花、五果、壽麵、紅龜粿、清茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-touya-2028-02-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+DESCRIPTION:農曆二月初二｜祈福重點：正財事業、店面生意、房產安穩｜吉時：上午 07:00–13:00｜供品建議：麻糬（黏錢）、帶殼花生（好事發生）、酒水三杯、三牲、四季鮮果、發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-wenchang-dijun-2028-02-27@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+DESCRIPTION:農曆二月初三｜祈福重點：金榜題名、考公考證、職場升遷、文思泉湧｜吉時：上午 07:00–11:00（辰巳文昌吉時）｜供品建議：青蔥（聰明）、芹菜（勤學）、白蘿蔔（好彩頭）、竹筍（節節高升）、粽子或發糕（包中），可帶准考證影本過香爐（忌拜鴨蛋、丸子、烏龍茶）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-birthday-2028-03-14@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280314
+DTEND;VALUE=DATE:20280315
+SUMMARY:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+DESCRIPTION:農曆二月十九｜祈福重點：消災解厄、身心健康、求子平安（香港另有「觀音開庫」正月廿六習俗）｜吉時：上午 06:00–11:00（宜早齋茹素）｜供品建議：全素供品：蘭花或蓮花、清茶三杯、素果五樣、壽桃、素壽麵（嚴忌葷食與酒類，當日宜茹素行善）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xuantian-shangdi-2028-03-28@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+DESCRIPTION:農曆三月初三｜祈福重點：斬妖除厄、事業破局、出入平安｜吉時：上午 07:00–11:00｜供品建議：鮮花、素果、壽麵、壽桃、清茶（玄天上帝廟多忌拜紅龜粿與麵龜，因聖像腳踏龜蛇，改用壽桃發糕最敬重）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-baosheng-wucaishen-2028-04-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+DESCRIPTION:農曆三月十五｜祈福重點：保生大帝祈求病癒健康；武財神祈求業務業績、投資正偏財與補財庫｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、清茶或美酒（注意：武財神玄壇真君忌拜豬肉，若備葷牲宜用雞魚替代或全用素果甜點！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhusheng-niangniang-2028-04-14@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+DESCRIPTION:農曆三月二十｜祈福重點：備孕求好孕（換花求子）、孕期順產、孩童平安長大｜吉時：上午 08:00–12:00｜供品建議：百合或紅白鮮花（求女紅花、求男白花）、紅棗、花生、桂圓、瓜子（「早生貴子」）、壽麵、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-mazu-birthday-2028-04-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+DESCRIPTION:農曆三月廿三｜祈福重點：台灣、港澳、閩粵與東南亞最盛大女神慶典：祈求出入平安、外貿航運順遂、闔家康泰｜吉時：上午 07:00–11:00｜供品建議：鮮花一對、清茶三杯、五果、壽麵（麵線）、壽桃、發糕、紅龜粿｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-buddha-birthday-2028-05-02@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+DESCRIPTION:農曆四月初八｜祈福重點：浴佛淨心、消業增福慧（香港法定公眾假期、長洲太平清醮同日）｜吉時：上午 06:00–12:00｜供品建議：香花、清淨水、素果、素齋點心（全天宜茹素、參與寺院浴佛祈福）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-chenghuang-guanping-2028-06-05@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+DESCRIPTION:農曆五月十三｜祈福重點：化解口舌官非、小人退散、地方商業平安（大稻埕迎城隍盛典）｜吉時：上午 08:00–13:00｜供品建議：鮮花、五果、糕餅、清茶三杯、壽麵｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-enlightenment-2028-08-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+DESCRIPTION:農曆六月十九｜祈福重點：祈求貴人扶持、心願圓滿、化險為夷｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃與壽麵（忌葷腥酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guansheng-dijun-2028-08-14@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280814
+DTEND;VALUE=DATE:20280815
+SUMMARY:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+DESCRIPTION:農曆六月廿四｜祈福重點：企業商號最重視之武財神誕：祈求業績長紅、合夥守信、貴人相挺、鎮宅辟邪｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、熟三牲或素品、好茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-qixi-qiniangma-kuixing-2028-08-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280826
+DTEND;VALUE=DATE:20280827
+SUMMARY:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+DESCRIPTION:農曆七月初七｜祈福重點：拜月老/七娘媽求正緣與護佑孩童平安；考生拜魁星爺求「獨佔鰲頭」｜吉時：下午 15:00–18:30（申酉吉時）｜供品建議：油飯、麻油雞、圓仔花、雞冠花、軟粿、胭脂水粉（拜七娘媽宜於午後黃昏祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhongyuan-diguan-2028-09-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+DESCRIPTION:農曆七月十五｜祈福重點：上午拜地官大帝祈求赦罪解厄與年中補財庫；下午祭祖與戶外中元普渡好兄弟｜吉時：拜地官上午 07:00–11:00；普渡下午 13:30–17:00｜供品建議：上午拜地官備清茶五果壽麵；下午普渡於門外備三牲、餅乾泡麵罐頭、臉盆毛巾（普渡忌拜香蕉李子梨子「招你來」！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-midautumn-tudigong-yuelao-2028-10-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+DESCRIPTION:農曆八月十五｜祈福重點：全年最強求姻緣正緣吉日（月老生日）＋下半年財運豐收謝神（秋祭土地公）｜吉時：上午 09:00–17:00（賞月拜月可於晚間）｜供品建議：拜月老：月餅、甜巧克力/喜糖、紅棗枸杞、鮮花（成雙成對，忌帶傘入場）；拜土地公：月餅、柚子、麻糬、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-nezha-doumu-chongyang-2028-10-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+DESCRIPTION:農曆九月初九｜祈福重點：斗母元君護佑元辰光彩與長輩健康長壽；三太子護佑運輸物流、業務跑單與孩童平安｜吉時：上午 07:00–12:00｜供品建議：重陽糕、菊花茶、五果、壽麵；拜三太子可備甜餅乾、糖果汽水等童趣點心｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-renunciation-2028-11-05@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281105
+DTEND;VALUE=DATE:20281106
+SUMMARY:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+DESCRIPTION:農曆九月十九｜祈福重點：年末靜心祈福、消災延壽、家庭和睦（三大觀音誕之一）｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃、素齋（忌葷食酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xiayuan-shuiguan-2028-11-30@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+SUMMARY:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+DESCRIPTION:農曆十月十五｜祈福重點：三官大帝壓軸吉日：「水官解厄」化解本年阻滯，為來年提前鋪路補運｜吉時：上午 07:00–11:00｜供品建議：鮮花、清茶三杯、五果（龍眼乾、柑橘等）、壽麵、紅龜粿或發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-weiya-2029-01-30@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290130
+DTEND;VALUE=DATE:20290131
+SUMMARY:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+DESCRIPTION:農曆腊月十六｜祈福重點：商家與上班族叩謝土地公一整年庇佑財源廣進，同步祭拜地基主保家宅安寧｜吉時：上午 08:00–15:00（地基主宜午後祭拜）｜供品建議：刈包（外型似錢包夾滿財富）、潤餅、麻糬、花生、三牲、四果、清茶美酒｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-sending-gods-qingtun-2029-02-07@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290207
+DTEND;VALUE=DATE:20290208
+SUMMARY:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+DESCRIPTION:農曆腊月廿四｜祈福重點：恭送眾神回天庭稟報吉言，送神後才可移動神像與香爐「清屯」除舊佈新！｜吉時：清晨 05:00–09:00（「送神早」越早越吉，拜完清屯）｜供品建議：麥芽糖、甜湯圓、發糕（讓灶神嘴甜說好話）、鮮花、五果、清茶三杯（「送神早」宜清晨祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-maitreya-new-year-2029-02-13@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:🙏 新春祈福・彌勒尊佛聖誕
+DESCRIPTION:農曆正月初一｜祈福重點：開春納福、闔家平安｜吉時：子時開正至上午 11:00 前｜供品建議：鮮花、清茶、五果（橘子/蘋果/鳳梨）、發糕、年糕（佛前宜素果齋品，忌葷食）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 新春祈福・彌勒尊佛聖誕
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-welcoming-gods-2029-02-16@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290216
+DTEND;VALUE=DATE:20290217
+SUMMARY:🙏 接神日（恭迎灶神與諸神返民間）
+DESCRIPTION:農曆正月初四｜祈福重點：迎神駐宅、家宅興旺｜吉時：下午 13:00–17:00（送神早、接神晚）｜供品建議：甜湯圓、發糕、三牲或素果、甜茶三杯（「送神早、接神晚」，宜午後祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 接神日（恭迎灶神與諸神返民間）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-god-of-wealth-cny5-2029-02-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290217
+DTEND;VALUE=DATE:20290218
+SUMMARY:🙏 五路財神聖誕（初五迎財神・開工開市）
+DESCRIPTION:農曆正月初五｜祈福重點：招財進寶、公司開工大吉｜吉時：清晨 05:00–11:00（辰巳吉時）｜供品建議：香蕉、李子、梨子、鳳梨（「招你來旺」）、發糕、甜點糖果（忌拜蘋果「貧」與蓮霧「空心」）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 五路財神聖誕（初五迎財神・開工開市）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-jade-emperor-2029-02-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290221
+DTEND;VALUE=DATE:20290222
+SUMMARY:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+DESCRIPTION:農曆正月初九｜祈福重點：全年最大祈福日、消災賜福、補運｜吉時：初八晚 23:00（子時）至初九上午 07:00｜供品建議：頂桌全素（鮮花、清茶三杯、五果、六齋：金針/木耳/香菇/冬粉/紅棗/桂圓、麵線、紅龜粿），沐浴淨身朝天祭拜｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-shangyuan-tianguan-2029-02-27@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+DESCRIPTION:農曆正月十五｜祈福重點：天官賜福、年初補財庫首選吉日｜吉時：子時或上午 07:00–11:00｜供品建議：元宵湯圓三碗、鮮花、五果、壽麵、紅龜粿、清茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-touya-2029-03-16@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290316
+DTEND;VALUE=DATE:20290317
+SUMMARY:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+DESCRIPTION:農曆二月初二｜祈福重點：正財事業、店面生意、房產安穩｜吉時：上午 07:00–13:00｜供品建議：麻糬（黏錢）、帶殼花生（好事發生）、酒水三杯、三牲、四季鮮果、發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-wenchang-dijun-2029-03-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290317
+DTEND;VALUE=DATE:20290318
+SUMMARY:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+DESCRIPTION:農曆二月初三｜祈福重點：金榜題名、考公考證、職場升遷、文思泉湧｜吉時：上午 07:00–11:00（辰巳文昌吉時）｜供品建議：青蔥（聰明）、芹菜（勤學）、白蘿蔔（好彩頭）、竹筍（節節高升）、粽子或發糕（包中），可帶准考證影本過香爐（忌拜鴨蛋、丸子、烏龍茶）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-birthday-2029-04-02@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290402
+DTEND;VALUE=DATE:20290403
+SUMMARY:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+DESCRIPTION:農曆二月十九｜祈福重點：消災解厄、身心健康、求子平安（香港另有「觀音開庫」正月廿六習俗）｜吉時：上午 06:00–11:00（宜早齋茹素）｜供品建議：全素供品：蘭花或蓮花、清茶三杯、素果五樣、壽桃、素壽麵（嚴忌葷食與酒類，當日宜茹素行善）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xuantian-shangdi-2029-04-16@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290416
+DTEND;VALUE=DATE:20290417
+SUMMARY:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+DESCRIPTION:農曆三月初三｜祈福重點：斬妖除厄、事業破局、出入平安｜吉時：上午 07:00–11:00｜供品建議：鮮花、素果、壽麵、壽桃、清茶（玄天上帝廟多忌拜紅龜粿與麵龜，因聖像腳踏龜蛇，改用壽桃發糕最敬重）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-baosheng-wucaishen-2029-04-28@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290428
+DTEND;VALUE=DATE:20290429
+SUMMARY:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+DESCRIPTION:農曆三月十五｜祈福重點：保生大帝祈求病癒健康；武財神祈求業務業績、投資正偏財與補財庫｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、清茶或美酒（注意：武財神玄壇真君忌拜豬肉，若備葷牲宜用雞魚替代或全用素果甜點！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhusheng-niangniang-2029-05-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290503
+DTEND;VALUE=DATE:20290504
+SUMMARY:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+DESCRIPTION:農曆三月二十｜祈福重點：備孕求好孕（換花求子）、孕期順產、孩童平安長大｜吉時：上午 08:00–12:00｜供品建議：百合或紅白鮮花（求女紅花、求男白花）、紅棗、花生、桂圓、瓜子（「早生貴子」）、壽麵、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-mazu-birthday-2029-05-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290506
+DTEND;VALUE=DATE:20290507
+SUMMARY:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+DESCRIPTION:農曆三月廿三｜祈福重點：台灣、港澳、閩粵與東南亞最盛大女神慶典：祈求出入平安、外貿航運順遂、闔家康泰｜吉時：上午 07:00–11:00｜供品建議：鮮花一對、清茶三杯、五果、壽麵（麵線）、壽桃、發糕、紅龜粿｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-buddha-birthday-2029-05-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290520
+DTEND;VALUE=DATE:20290521
+SUMMARY:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+DESCRIPTION:農曆四月初八｜祈福重點：浴佛淨心、消業增福慧（香港法定公眾假期、長洲太平清醮同日）｜吉時：上午 06:00–12:00｜供品建議：香花、清淨水、素果、素齋點心（全天宜茹素、參與寺院浴佛祈福）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-chenghuang-guanping-2029-06-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290624
+DTEND;VALUE=DATE:20290625
+SUMMARY:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+DESCRIPTION:農曆五月十三｜祈福重點：化解口舌官非、小人退散、地方商業平安（大稻埕迎城隍盛典）｜吉時：上午 08:00–13:00｜供品建議：鮮花、五果、糕餅、清茶三杯、壽麵｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-enlightenment-2029-07-29@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290729
+DTEND;VALUE=DATE:20290730
+SUMMARY:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+DESCRIPTION:農曆六月十九｜祈福重點：祈求貴人扶持、心願圓滿、化險為夷｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃與壽麵（忌葷腥酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guansheng-dijun-2029-08-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290803
+DTEND;VALUE=DATE:20290804
+SUMMARY:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+DESCRIPTION:農曆六月廿四｜祈福重點：企業商號最重視之武財神誕：祈求業績長紅、合夥守信、貴人相挺、鎮宅辟邪｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、熟三牲或素品、好茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-qixi-qiniangma-kuixing-2029-08-16@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290816
+DTEND;VALUE=DATE:20290817
+SUMMARY:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+DESCRIPTION:農曆七月初七｜祈福重點：拜月老/七娘媽求正緣與護佑孩童平安；考生拜魁星爺求「獨佔鰲頭」｜吉時：下午 15:00–18:30（申酉吉時）｜供品建議：油飯、麻油雞、圓仔花、雞冠花、軟粿、胭脂水粉（拜七娘媽宜於午後黃昏祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhongyuan-diguan-2029-08-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+DESCRIPTION:農曆七月十五｜祈福重點：上午拜地官大帝祈求赦罪解厄與年中補財庫；下午祭祖與戶外中元普渡好兄弟｜吉時：拜地官上午 07:00–11:00；普渡下午 13:30–17:00｜供品建議：上午拜地官備清茶五果壽麵；下午普渡於門外備三牲、餅乾泡麵罐頭、臉盆毛巾（普渡忌拜香蕉李子梨子「招你來」！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-midautumn-tudigong-yuelao-2029-09-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+DESCRIPTION:農曆八月十五｜祈福重點：全年最強求姻緣正緣吉日（月老生日）＋下半年財運豐收謝神（秋祭土地公）｜吉時：上午 09:00–17:00（賞月拜月可於晚間）｜供品建議：拜月老：月餅、甜巧克力/喜糖、紅棗枸杞、鮮花（成雙成對，忌帶傘入場）；拜土地公：月餅、柚子、麻糬、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-nezha-doumu-chongyang-2029-10-16@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+DESCRIPTION:農曆九月初九｜祈福重點：斗母元君護佑元辰光彩與長輩健康長壽；三太子護佑運輸物流、業務跑單與孩童平安｜吉時：上午 07:00–12:00｜供品建議：重陽糕、菊花茶、五果、壽麵；拜三太子可備甜餅乾、糖果汽水等童趣點心｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-renunciation-2029-10-26@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291026
+DTEND;VALUE=DATE:20291027
+SUMMARY:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+DESCRIPTION:農曆九月十九｜祈福重點：年末靜心祈福、消災延壽、家庭和睦（三大觀音誕之一）｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃、素齋（忌葷食酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xiayuan-shuiguan-2029-11-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291120
+DTEND;VALUE=DATE:20291121
+SUMMARY:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+DESCRIPTION:農曆十月十五｜祈福重點：三官大帝壓軸吉日：「水官解厄」化解本年阻滯，為來年提前鋪路補運｜吉時：上午 07:00–11:00｜供品建議：鮮花、清茶三杯、五果（龍眼乾、柑橘等）、壽麵、紅龜粿或發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-weiya-2030-01-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300119
+DTEND;VALUE=DATE:20300120
+SUMMARY:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+DESCRIPTION:農曆腊月十六｜祈福重點：商家與上班族叩謝土地公一整年庇佑財源廣進，同步祭拜地基主保家宅安寧｜吉時：上午 08:00–15:00（地基主宜午後祭拜）｜供品建議：刈包（外型似錢包夾滿財富）、潤餅、麻糬、花生、三牲、四果、清茶美酒｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 尾牙拜土地公（臘月十六年終謝神・犒賞員工）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-sending-gods-qingtun-2030-01-27@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300127
+DTEND;VALUE=DATE:20300128
+SUMMARY:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+DESCRIPTION:農曆腊月廿四｜祈福重點：恭送眾神回天庭稟報吉言，送神後才可移動神像與香爐「清屯」除舊佈新！｜吉時：清晨 05:00–09:00（「送神早」越早越吉，拜完清屯）｜供品建議：麥芽糖、甜湯圓、發糕（讓灶神嘴甜說好話）、鮮花、五果、清茶三杯（「送神早」宜清晨祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 送神日・清屯掃塵（恭送灶君與諸神朝天述職）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-maitreya-new-year-2030-02-03@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300203
+DTEND;VALUE=DATE:20300204
+SUMMARY:🙏 新春祈福・彌勒尊佛聖誕
+DESCRIPTION:農曆正月初一｜祈福重點：開春納福、闔家平安｜吉時：子時開正至上午 11:00 前｜供品建議：鮮花、清茶、五果（橘子/蘋果/鳳梨）、發糕、年糕（佛前宜素果齋品，忌葷食）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 新春祈福・彌勒尊佛聖誕
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-welcoming-gods-2030-02-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300206
+DTEND;VALUE=DATE:20300207
+SUMMARY:🙏 接神日（恭迎灶神與諸神返民間）
+DESCRIPTION:農曆正月初四｜祈福重點：迎神駐宅、家宅興旺｜吉時：下午 13:00–17:00（送神早、接神晚）｜供品建議：甜湯圓、發糕、三牲或素果、甜茶三杯（「送神早、接神晚」，宜午後祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 接神日（恭迎灶神與諸神返民間）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-god-of-wealth-cny5-2030-02-07@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300207
+DTEND;VALUE=DATE:20300208
+SUMMARY:🙏 五路財神聖誕（初五迎財神・開工開市）
+DESCRIPTION:農曆正月初五｜祈福重點：招財進寶、公司開工大吉｜吉時：清晨 05:00–11:00（辰巳吉時）｜供品建議：香蕉、李子、梨子、鳳梨（「招你來旺」）、發糕、甜點糖果（忌拜蘋果「貧」與蓮霧「空心」）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 五路財神聖誕（初五迎財神・開工開市）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-jade-emperor-2030-02-11@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300211
+DTEND;VALUE=DATE:20300212
+SUMMARY:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+DESCRIPTION:農曆正月初九｜祈福重點：全年最大祈福日、消災賜福、補運｜吉時：初八晚 23:00（子時）至初九上午 07:00｜供品建議：頂桌全素（鮮花、清茶三杯、五果、六齋：金針/木耳/香菇/冬粉/紅棗/桂圓、麵線、紅龜粿），沐浴淨身朝天祭拜｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玉皇大帝萬壽（正月初九拜天公／天公生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-shangyuan-tianguan-2030-02-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300217
+DTEND;VALUE=DATE:20300218
+SUMMARY:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+DESCRIPTION:農曆正月十五｜祈福重點：天官賜福、年初補財庫首選吉日｜吉時：子時或上午 07:00–11:00｜供品建議：元宵湯圓三碗、鮮花、五果、壽麵、紅龜粿、清茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 上元天官大帝聖誕（元宵節・天官賜福・補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-tudigong-touya-2030-03-05@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+DESCRIPTION:農曆二月初二｜祈福重點：正財事業、店面生意、房產安穩｜吉時：上午 07:00–13:00｜供品建議：麻糬（黏錢）、帶殼花生（好事發生）、酒水三杯、三牲、四季鮮果、發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 福德正神土地公聖誕（頭牙・龍抬頭求財）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-wenchang-dijun-2030-03-06@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300306
+DTEND;VALUE=DATE:20300307
+SUMMARY:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+DESCRIPTION:農曆二月初三｜祈福重點：金榜題名、考公考證、職場升遷、文思泉湧｜吉時：上午 07:00–11:00（辰巳文昌吉時）｜供品建議：青蔥（聰明）、芹菜（勤學）、白蘿蔔（好彩頭）、竹筍（節節高升）、粽子或發糕（包中），可帶准考證影本過香爐（忌拜鴨蛋、丸子、烏龍茶）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 文昌帝君聖誕（考運升學・證照升遷祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-birthday-2030-03-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300322
+DTEND;VALUE=DATE:20300323
+SUMMARY:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+DESCRIPTION:農曆二月十九｜祈福重點：消災解厄、身心健康、求子平安（香港另有「觀音開庫」正月廿六習俗）｜吉時：上午 06:00–11:00（宜早齋茹素）｜供品建議：全素供品：蘭花或蓮花、清茶三杯、素果五樣、壽桃、素壽麵（嚴忌葷食與酒類，當日宜茹素行善）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩聖誕（觀音誕・祈求平安健康）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xuantian-shangdi-2030-04-05@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300405
+DTEND;VALUE=DATE:20300406
+SUMMARY:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+DESCRIPTION:農曆三月初三｜祈福重點：斬妖除厄、事業破局、出入平安｜吉時：上午 07:00–11:00｜供品建議：鮮花、素果、壽麵、壽桃、清茶（玄天上帝廟多忌拜紅龜粿與麵龜，因聖像腳踏龜蛇，改用壽桃發糕最敬重）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 玄天上帝萬壽（三月初三北極真武大帝聖誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-baosheng-wucaishen-2030-04-17@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300417
+DTEND;VALUE=DATE:20300418
+SUMMARY:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+DESCRIPTION:農曆三月十五｜祈福重點：保生大帝祈求病癒健康；武財神祈求業務業績、投資正偏財與補財庫｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、清茶或美酒（注意：武財神玄壇真君忌拜豬肉，若備葷牲宜用雞魚替代或全用素果甜點！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 保生大帝聖誕 暨 中路武財神趙公明萬壽
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhusheng-niangniang-2030-04-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300422
+DTEND;VALUE=DATE:20300423
+SUMMARY:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+DESCRIPTION:農曆三月二十｜祈福重點：備孕求好孕（換花求子）、孕期順產、孩童平安長大｜吉時：上午 08:00–12:00｜供品建議：百合或紅白鮮花（求女紅花、求男白花）、紅棗、花生、桂圓、瓜子（「早生貴子」）、壽麵、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 註生娘娘聖誕（求子備孕・順產護幼祈福）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-mazu-birthday-2030-04-25@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300425
+DTEND;VALUE=DATE:20300426
+SUMMARY:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+DESCRIPTION:農曆三月廿三｜祈福重點：台灣、港澳、閩粵與東南亞最盛大女神慶典：祈求出入平安、外貿航運順遂、闔家康泰｜吉時：上午 07:00–11:00｜供品建議：鮮花一對、清茶三杯、五果、壽麵（麵線）、壽桃、發糕、紅龜粿｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 天上聖母媽祖聖誕（三月廿三媽祖生）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-buddha-birthday-2030-05-09@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300509
+DTEND;VALUE=DATE:20300510
+SUMMARY:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+DESCRIPTION:農曆四月初八｜祈福重點：浴佛淨心、消業增福慧（香港法定公眾假期、長洲太平清醮同日）｜吉時：上午 06:00–12:00｜供品建議：香花、清淨水、素果、素齋點心（全天宜茹素、參與寺院浴佛祈福）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 釋迦牟尼佛誕辰（浴佛節／香港佛誕公眾假期）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-chenghuang-guanping-2030-06-13@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300613
+DTEND;VALUE=DATE:20300614
+SUMMARY:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+DESCRIPTION:農曆五月十三｜祈福重點：化解口舌官非、小人退散、地方商業平安（大稻埕迎城隍盛典）｜吉時：上午 08:00–13:00｜供品建議：鮮花、五果、糕餅、清茶三杯、壽麵｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 霞海城隍爺聖誕 暨 關平太子聖誕（關公磨刀日）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-enlightenment-2030-07-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300719
+DTEND;VALUE=DATE:20300720
+SUMMARY:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+DESCRIPTION:農曆六月十九｜祈福重點：祈求貴人扶持、心願圓滿、化險為夷｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃與壽麵（忌葷腥酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩得道紀念日（六月十九觀音成道誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guansheng-dijun-2030-07-24@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300724
+DTEND;VALUE=DATE:20300725
+SUMMARY:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+DESCRIPTION:農曆六月廿四｜祈福重點：企業商號最重視之武財神誕：祈求業績長紅、合夥守信、貴人相挺、鎮宅辟邪｜吉時：上午 07:00–11:00｜供品建議：鮮花、五果、發糕、壽桃、熟三牲或素品、好茶三杯｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 關聖帝君聖誕（六月廿四武財神關公萬壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-qixi-qiniangma-kuixing-2030-08-05@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300805
+DTEND;VALUE=DATE:20300806
+SUMMARY:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+DESCRIPTION:農曆七月初七｜祈福重點：拜月老/七娘媽求正緣與護佑孩童平安；考生拜魁星爺求「獨佔鰲頭」｜吉時：下午 15:00–18:30（申酉吉時）｜供品建議：油飯、麻油雞、圓仔花、雞冠花、軟粿、胭脂水粉（拜七娘媽宜於午後黃昏祭拜）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 七娘媽聖誕（做十六歲成年禮）暨 魁星爺誕辰・七夕求良緣
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-zhongyuan-diguan-2030-08-13@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300813
+DTEND;VALUE=DATE:20300814
+SUMMARY:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+DESCRIPTION:農曆七月十五｜祈福重點：上午拜地官大帝祈求赦罪解厄與年中補財庫；下午祭祖與戶外中元普渡好兄弟｜吉時：拜地官上午 07:00–11:00；普渡下午 13:30–17:00｜供品建議：上午拜地官備清茶五果壽麵；下午普渡於門外備三牲、餅乾泡麵罐頭、臉盆毛巾（普渡忌拜香蕉李子梨子「招你來」！）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中元地官大帝聖誕（地官赦罪・中元普渡・補年中財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-midautumn-tudigong-yuelao-2030-09-12@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300912
+DTEND;VALUE=DATE:20300913
+SUMMARY:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+DESCRIPTION:農曆八月十五｜祈福重點：全年最強求姻緣正緣吉日（月老生日）＋下半年財運豐收謝神（秋祭土地公）｜吉時：上午 09:00–17:00（賞月拜月可於晚間）｜供品建議：拜月老：月餅、甜巧克力/喜糖、紅棗枸杞、鮮花（成雙成對，忌帶傘入場）；拜土地公：月餅、柚子、麻糬、清茶｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中秋福德正神得道日 暨 月下老人聖誕（求姻緣・拜土地公）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-nezha-doumu-chongyang-2030-10-05@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301005
+DTEND;VALUE=DATE:20301006
+SUMMARY:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+DESCRIPTION:農曆九月初九｜祈福重點：斗母元君護佑元辰光彩與長輩健康長壽；三太子護佑運輸物流、業務跑單與孩童平安｜吉時：上午 07:00–12:00｜供品建議：重陽糕、菊花茶、五果、壽麵；拜三太子可備甜餅乾、糖果汽水等童趣點心｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 中壇元帥三太子聖誕 暨 斗母元君萬壽（重陽敬老延壽）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-guanyin-renunciation-2030-10-15@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301015
+DTEND;VALUE=DATE:20301016
+SUMMARY:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+DESCRIPTION:農曆九月十九｜祈福重點：年末靜心祈福、消災延壽、家庭和睦（三大觀音誕之一）｜吉時：上午 06:00–11:00｜供品建議：全素鮮花、清茶、五果、素壽桃、素齋（忌葷食酒水）｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 觀世音菩薩出家紀念日（九月十九觀音誕）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deity-xiayuan-shuiguan-2030-11-10@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301110
+DTEND;VALUE=DATE:20301111
+SUMMARY:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+DESCRIPTION:農曆十月十五｜祈福重點：三官大帝壓軸吉日：「水官解厄」化解本年阻滯，為來年提前鋪路補運｜吉時：上午 07:00–11:00｜供品建議：鮮花、清茶三杯、五果（龍眼乾、柑橘等）、壽麵、紅龜粿或發糕｜詳見 https://lunarli.com/zh-hant/deity-birthdays-2027
+URL:https://lunarli.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🙏 下元水官大帝聖誕（水官解厄・年尾消災補財庫）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

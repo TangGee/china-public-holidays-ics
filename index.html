@@ -36,12 +36,25 @@
     </header>
 
     <section>
-      <h2>1. Quick Start — Zero-Auth CORS JSON API</h2>
+      <h2>1. Quick Start — Multi-Year Zero-Auth CORS JSON API (2026–2028) &amp; Zero-Code Integrations</h2>
       <div class="card">
-        <p>Fetch all 7 official 2027 holidays and 5 swapped weekend workdays directly in browser apps, Node.js, Python, or edge workers:</p>
-        <pre><code>const res = await fetch('https://lunarli.com/feeds/china-public-holidays-2027.json');
+        <p>Fetch official Mainland China public holidays, swapped weekend workdays (调休), and astronomical festival previews directly in browser apps, Node.js, Python, Excel Power Query, or Google Sheets:</p>
+        <ul>
+          <li><strong>2026 Official Schedule JSON</strong>: <a href="https://lunarli.com/feeds/china-public-holidays-2026.json">https://lunarli.com/feeds/china-public-holidays-2026.json</a></li>
+          <li><strong>2027 Official Schedule + 5 Make-Up Workdays JSON</strong>: <a href="https://lunarli.com/feeds/china-public-holidays-2027.json">https://lunarli.com/feeds/china-public-holidays-2027.json</a></li>
+          <li><strong>2028 Astronomical Festivals &amp; 24 Solar Terms Preview JSON</strong>: <a href="https://lunarli.com/feeds/china-festivals-2028-preview.json">https://lunarli.com/feeds/china-festivals-2028-preview.json</a></li>
+        </ul>
+        <pre><code>// JavaScript / TypeScript / Cloudflare Worker
+const res = await fetch('https://lunarli.com/feeds/china-public-holidays-2027.json');
 const { holidays, makeupWorkdays } = await res.json();
-// makeupWorkdays => ["2027-01-31", "2027-02-14", "2027-05-08", "2027-09-26", "2027-10-09"]</code></pre>
+
+# Python (Pandas / Airflow / ERP)
+import requests
+data = requests.get("https://lunarli.com/feeds/china-public-holidays-2027.json").json()
+tiaoxiu_dates = {w["date"] for w in data["makeupWorkdays"]}
+
+// Excel Power Query: Data -> From Web -> https://lunarli.com/feeds/china-public-holidays-2027.json
+// Google Sheets Apps Script: JSON.parse(UrlFetchApp.fetch("https://lunarli.com/feeds/china-public-holidays-2027.json").getContentText())</code></pre>
         <p style="margin-bottom:0;">Need interactive date math? Try the <a href="https://lunarli.com/china-public-holidays-2027">2027 China Real Business Days Calculator &amp; Foreign Traveler Trip Crowd Checker</a>.</p>
       </div>
     </section>
@@ -76,64 +89,65 @@ const { holidays, makeupWorkdays } = await res.json();
     </section>
 
     <section>
-      <h2>4. One-Click Calendar Subscriptions (.ics)</h2>
+      <h2>4. One-Click Calendar Subscriptions (.ics &amp; 5-Year Rolling 2026–2030 webcal://)</h2>
       <div class="card">
         <ul>
           <li><strong>2027 China Public Holidays &amp; 5 Make-Up Workdays</strong>: <a href="https://lunarli.com/feeds/china-public-holidays-2027.ics">https://lunarli.com/feeds/china-public-holidays-2027.ics</a></li>
-          <li><strong>2027 Chinese Traditional Festivals</strong>: <a href="https://lunarli.com/feeds/chinese-festivals-2027.ics">https://lunarli.com/feeds/chinese-festivals-2027.ics</a></li>
-          <li><strong>2027 Chinese 24 Solar Terms (二十四节气)</strong>: <a href="https://lunarli.com/feeds/solar-terms-2027.ics">https://lunarli.com/feeds/solar-terms-2027.ics</a></li>
-          <li><strong>2027 Lunar 1st &amp; 15th Days (初一/十五)</strong>: <a href="https://lunarli.com/feeds/lunar-1st-15th-2027.ics">https://lunarli.com/feeds/lunar-1st-15th-2027.ics</a></li>
+          <li><strong>2026–2030 5-Year Rolling Lunar 1st &amp; 15th (初一十五)</strong>: <a href="https://lunarli.com/feeds/lunar-1st-15th-2026-2030.ics">https://lunarli.com/feeds/lunar-1st-15th-2026-2030.ics</a></li>
+          <li><strong>2026–2030 5-Year Rolling Deity Birthdays (神明聖誕)</strong>: <a href="https://lunarli.com/feeds/deity-birthdays-2026-2030.ics">https://lunarli.com/feeds/deity-birthdays-2026-2030.ics</a></li>
+          <li><strong>2026–2030 5-Year Rolling Chinese Traditional Festivals</strong>: <a href="https://lunarli.com/feeds/chinese-festivals-2026-2030.ics">https://lunarli.com/feeds/chinese-festivals-2026-2030.ics</a></li>
+          <li><strong>2026–2030 5-Year Rolling 24 Solar Terms (二十四节气)</strong>: <a href="https://lunarli.com/feeds/solar-terms-2026-2030.ics">https://lunarli.com/feeds/solar-terms-2026-2030.ics</a></li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>5. Multilingual Interactive Guides &amp; 1,181-Page Directory (EN / 中文 / 日本語 / 한국어)</h2>
+      <h2>5. Multilingual Interactive Guides &amp; 1,201-Page Directory (EN / 中文 / 日本語 / 한국어)</h2>
       <div class="grid">
         <div class="card">
           <strong>English Edition</strong>
           <ul>
             <li><a href="https://lunarli.com/">Chinese Lunar Calendar Today</a></li>
             <li><a href="https://lunarli.com/china-public-holidays-2027">2027 China Holidays &amp; Business Days</a></li>
+            <li><a href="https://lunarli.com/tools/compare-dates">Compare Auspicious Dates (Couple Clash &amp; Family Link)</a></li>
+            <li><a href="https://lunarli.com/tools/bazi-calculator">Pro BaZi Calculator (True Solar Time &amp; Ten Gods)</a></li>
             <li><a href="https://lunarli.com/tools/chinese-zodiac">Chinese Zodiac Sign &amp; Element Calculator</a></li>
-            <li><a href="https://lunarli.com/tools/tai-sui-2027">2027 Tai Sui Zodiac Clash Checker</a></li>
-            <li><a href="https://lunarli.com/auspicious-dates/haircut-2027">2027 Lucky Haircut, Car &amp; Wedding Dates</a></li>
-            <li><a href="https://lunarli.com/2027-fire-goat-baby-guide">2027 Fire Goat Baby Birth Month Guide</a></li>
+            <li><a href="https://lunarli.com/deity-birthdays-2027">2027 Chinese Deity Birthdays &amp; Worship Calendar</a></li>
             <li><a href="https://lunarli.com/directory">Complete All-Pages HTML Sitemap</a></li>
           </ul>
         </div>
         <div class="card">
-          <strong>日本語 (Japanese · 100 Pages)</strong>
+          <strong>日本語 (Japanese · 104 Pages)</strong>
           <ul>
-            <li><a href="https://lunarli.com/ja/">中華万年暦トップ（今日の旧暦）</a></li>
+            <li><a href="https://lunarli.com/ja/">中華万年暦トップ（今日の旧暦・六曜）</a></li>
+            <li><a href="https://lunarli.com/ja/kaiun-calendar-2027">2027年 開運日カレンダー（一粒万倍日・天赦日・大安）</a></li>
             <li><a href="https://lunarli.com/ja/china-holidays-2027">2027年 中国の祝日・振替出勤日（調休）</a></li>
-            <li><a href="https://lunarli.com/ja/tools/chinese-zodiac">中国十二支（干支）・五行診断ツール</a></li>
-            <li><a href="https://lunarli.com/ja/calendar/2027/02">2027年2月 旧暦・春節カレンダー対照表</a></li>
-            <li><a href="https://lunarli.com/ja/auspicious-dates/wedding-2027">2027年 結婚・開業・散髪の吉日一覧</a></li>
-            <li><a href="https://lunarli.com/ja/festival/chinese-new-year">2027年 春節・中秋節など主要祝日日程</a></li>
+            <li><a href="https://lunarli.com/ja/tools/bazi-calculator">四柱推命プロ精密命式（真太陽時・蔵干・通変星）</a></li>
+            <li><a href="https://lunarli.com/ja/tools/compare-dates">候補吉日 横並び比較シート＆家族共有URL</a></li>
+            <li><a href="https://lunarli.com/ja/auspicious-dates/wedding-2027">2027年 結婚・入籍・開業の吉日一覧</a></li>
             <li><a href="https://lunarli.com/ja/directory">日本語 全ページ総合ディレクトリ</a></li>
           </ul>
         </div>
         <div class="card">
-          <strong>한국어 (Korean · 100 Pages)</strong>
+          <strong>한국어 (Korean · 104 Pages)</strong>
           <ul>
-            <li><a href="https://lunarli.com/ko/">중화만년력 홈 (오늘의 음력)</a></li>
+            <li><a href="https://lunarli.com/ko/">중화만년력 홈 (오늘의 음력 · 손없는 날)</a></li>
+            <li><a href="https://lunarli.com/ko/son-eomneun-nal-2027">2027년 손없는 날 달력 &amp; 평일 손 방향 조회</a></li>
             <li><a href="https://lunarli.com/ko/china-holidays-2027">2027년 중국 공휴일 &amp; 대체근무일(조휴)</a></li>
-            <li><a href="https://lunarli.com/ko/tools/chinese-zodiac">중국 12띠 · 오행 생년월일 계산기</a></li>
-            <li><a href="https://lunarli.com/ko/calendar/2027/02">2027년 2월 음력 달력 · 일진표</a></li>
+            <li><a href="https://lunarli.com/ko/tools/bazi-calculator">정통 사주팔자 만세력 (진태양시 · 지장간 · 십신)</a></li>
+            <li><a href="https://lunarli.com/ko/tools/compare-dates">후보 길일 비교함 (커플 궁합 &amp; 가족 공유)</a></li>
             <li><a href="https://lunarli.com/ko/auspicious-dates/wedding-2027">2027년 결혼 · 이사 · 개업 길일 달력</a></li>
-            <li><a href="https://lunarli.com/ko/festival/chinese-new-year">2027년 춘절(설날) · 추석 날짜 안내</a></li>
             <li><a href="https://lunarli.com/ko/directory">한국어 전체 페이지 디렉터리</a></li>
           </ul>
         </div>
         <div class="card">
           <strong>简体中文 / 繁體中文</strong>
           <ul>
-            <li><a href="https://lunarli.com/zh/">中华万年历网页版（今日黄历）</a></li>
-            <li><a href="https://lunarli.com/zh-hant/">中華萬年曆・農民曆 / 通勝</a></li>
-            <li><a href="https://lunarli.com/zh/tools/chinese-zodiac">生肖属相与五行速查器（立春/春节双界）</a></li>
-            <li><a href="https://lunarli.com/zh/tools/tai-sui-2027">2027 丁未羊年犯太岁与躲春查询</a></li>
-            <li><a href="https://lunarli.com/zh/auspicious-dates/haircut-2027">2027 理发·提车·领证黄道吉日表</a></li>
+            <li><a href="https://lunarli.com/zh/">中华万年历网页版（今日黄历 · A+长辈大字）</a></li>
+            <li><a href="https://lunarli.com/zh-hant/deity-birthdays-2027">2027 神明聖誕與拜拜行事曆（天公生/媽祖/月老）</a></li>
+            <li><a href="https://lunarli.com/zh/tools/compare-dates">候选吉日对比夹（年支+日支夫妻宫双重核验）</a></li>
+            <li><a href="https://lunarli.com/zh/tools/bazi-calculator">专业四柱八字排盘（真太阳时·精确交节·十神）</a></li>
+            <li><a href="https://lunarli.com/zh/tools/tai-sui-2027">2027 丁未羊年犯太岁与立春躲春（09:46交节）</a></li>
             <li><a href="https://lunarli.com/zh/2027-fire-goat-baby-guide">2027 丁未火羊宝宝出生吉月指南</a></li>
             <li><a href="https://lunarli.com/zh/directory">简体全站总目录</a> · <a href="https://lunarli.com/zh-hant/directory">繁體總目錄</a></li>
           </ul>

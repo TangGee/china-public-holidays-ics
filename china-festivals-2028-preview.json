@@ -1,0 +1,175 @@
+{
+  "year": 2028,
+  "country": "CN",
+  "status": "astronomical-preview",
+  "zodiacYear": "戊申 (Earth Monkey · 土猴年)",
+  "note": "Exact astronomical festival & solar-term dates computed via Purple Mountain Observatory UTC+8 standard. Official State Council Tiaoxiu make-up workdays for 2028 will be added upon release in Nov 2027.",
+  "license": "MIT",
+  "homepage": "https://lunarli.com/year-of-earth-monkey-2028",
+  "majorFestivals": [
+    {
+      "id": "new-year-2028",
+      "nameEn": "New Year's Day",
+      "nameZh": "元旦",
+      "date": "2028-01-01"
+    },
+    {
+      "id": "cny-eve-2028",
+      "nameEn": "Chinese New Year Eve",
+      "nameZh": "除夕",
+      "date": "2028-01-25"
+    },
+    {
+      "id": "cny-2028",
+      "nameEn": "Chinese New Year (Spring Festival)",
+      "nameZh": "春节（正月初一）",
+      "date": "2028-01-26"
+    },
+    {
+      "id": "lantern-2028",
+      "nameEn": "Lantern Festival",
+      "nameZh": "元宵节",
+      "date": "2028-02-09"
+    },
+    {
+      "id": "qingming-2028",
+      "nameEn": "Qingming Festival",
+      "nameZh": "清明节",
+      "date": "2028-04-04"
+    },
+    {
+      "id": "labor-day-2028",
+      "nameEn": "Labor Day",
+      "nameZh": "劳动节",
+      "date": "2028-05-01"
+    },
+    {
+      "id": "dragon-boat-2028",
+      "nameEn": "Dragon Boat Festival",
+      "nameZh": "端午节",
+      "date": "2028-05-28"
+    },
+    {
+      "id": "qixi-2028",
+      "nameEn": "Qixi Festival",
+      "nameZh": "七夕节",
+      "date": "2028-08-26"
+    },
+    {
+      "id": "mid-autumn-2028",
+      "nameEn": "Mid-Autumn Festival",
+      "nameZh": "中秋节",
+      "date": "2028-10-03"
+    },
+    {
+      "id": "national-day-2028",
+      "nameEn": "National Day",
+      "nameZh": "国庆节",
+      "date": "2028-10-01"
+    },
+    {
+      "id": "double-ninth-2028",
+      "nameEn": "Double Ninth Festival",
+      "nameZh": "重阳节",
+      "date": "2028-10-26"
+    }
+  ],
+  "solarTerms": [
+    {
+      "date": "2028-01-06",
+      "summary": "Minor Cold (小寒 Xiǎohán)"
+    },
+    {
+      "date": "2028-01-20",
+      "summary": "Major Cold (大寒 Dàhán)"
+    },
+    {
+      "date": "2028-02-04",
+      "summary": "Start of Spring (立春 Lìchūn)"
+    },
+    {
+      "date": "2028-02-19",
+      "summary": "Rain Water (雨水 Yǔshuǐ)"
+    },
+    {
+      "date": "2028-03-05",
+      "summary": "Awakening of Insects (惊蛰 Jīngzhé)"
+    },
+    {
+      "date": "2028-03-20",
+      "summary": "Spring Equinox (春分 Chūnfēn)"
+    },
+    {
+      "date": "2028-04-04",
+      "summary": "Pure Brightness (清明 Qīngmíng)"
+    },
+    {
+      "date": "2028-04-19",
+      "summary": "Grain Rain (谷雨 Gǔyǔ)"
+    },
+    {
+      "date": "2028-05-05",
+      "summary": "Start of Summer (立夏 Lìxià)"
+    },
+    {
+      "date": "2028-05-20",
+      "summary": "Grain Buds (小满 Xiǎomǎn)"
+    },
+    {
+      "date": "2028-06-05",
+      "summary": "Grain in Ear (芒种 Mángzhòng)"
+    },
+    {
+      "date": "2028-06-21",
+      "summary": "Summer Solstice (夏至 Xiàzhì)"
+    },
+    {
+      "date": "2028-07-06",
+      "summary": "Minor Heat (小暑 Xiǎoshǔ)"
+    },
+    {
+      "date": "2028-07-22",
+      "summary": "Major Heat (大暑 Dàshǔ)"
+    },
+    {
+      "date": "2028-08-07",
+      "summary": "Start of Autumn (立秋 Lìqiū)"
+    },
+    {
+      "date": "2028-08-22",
+      "summary": "End of Heat (处暑 Chǔshǔ)"
+    },
+    {
+      "date": "2028-09-07",
+      "summary": "White Dew (白露 Báilù)"
+    },
+    {
+      "date": "2028-09-22",
+      "summary": "Autumn Equinox (秋分 Qiūfēn)"
+    },
+    {
+      "date": "2028-10-08",
+      "summary": "Cold Dew (寒露 Hánlù)"
+    },
+    {
+      "date": "2028-10-23",
+      "summary": "Descent of Frost (霜降 Shuāngjiàng)"
+    },
+    {
+      "date": "2028-11-07",
+      "summary": "Start of Winter (立冬 Lìdōng)"
+    },
+    {
+      "date": "2028-11-22",
+      "summary": "Minor Snow (小雪 Xiǎoxuě)"
+    },
+    {
+      "date": "2028-12-06",
+      "summary": "Major Snow (大雪 Dàxuě)"
+    },
+    {
+      "date": "2028-12-21",
+      "summary": "Winter Solstice (冬至 Dōngzhì)"
+    }
+  ]
+}

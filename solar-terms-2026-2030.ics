@@ -1,0 +1,1088 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lunarli//Chinese Perpetual Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2026–2030 Chinese 24 Solar Terms (5-Year Rolling) — Lunarli
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:solarterm-2026-1-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:Minor Cold (小寒 Xiǎohán)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Cold (小寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-1-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:Major Cold (大寒 Dàhán)
+DESCRIPTION:Chinese 24 Solar Terms — Major Cold (大寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-2-4@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:Start of Spring (立春 Lìchūn)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Spring (立春). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-2-18@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Rain Water (雨水 Yǔshuǐ)
+DESCRIPTION:Chinese 24 Solar Terms — Rain Water (雨水). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-3-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:Awakening of Insects (惊蛰 Jīngzhé)
+DESCRIPTION:Chinese 24 Solar Terms — Awakening of Insects (惊蛰). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-3-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Spring Equinox (春分 Chūnfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Spring Equinox (春分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-4-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Pure Brightness (清明 Qīngmíng)
+DESCRIPTION:Chinese 24 Solar Terms — Pure Brightness (清明). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-4-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Grain Rain (谷雨 Gǔyǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Rain (谷雨). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:Start of Summer (立夏 Lìxià)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Summer (立夏). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-5-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Grain Buds (小满 Xiǎomǎn)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Buds (小满). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-6-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+SUMMARY:Grain in Ear (芒种 Mángzhòng)
+DESCRIPTION:Chinese 24 Solar Terms — Grain in Ear (芒种). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-6-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Summer Solstice (夏至 Xiàzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Summer Solstice (夏至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:Minor Heat (小暑 Xiǎoshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Heat (小暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-7-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:Major Heat (大暑 Dàshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Major Heat (大暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-8-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:Start of Autumn (立秋 Lìqiū)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Autumn (立秋). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-8-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:End of Heat (处暑 Chǔshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — End of Heat (处暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-9-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:White Dew (白露 Báilù)
+DESCRIPTION:Chinese 24 Solar Terms — White Dew (白露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-9-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Autumn Equinox (秋分 Qiūfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Autumn Equinox (秋分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-10-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Cold Dew (寒露 Hánlù)
+DESCRIPTION:Chinese 24 Solar Terms — Cold Dew (寒露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-10-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Descent of Frost (霜降 Shuāngjiàng)
+DESCRIPTION:Chinese 24 Solar Terms — Descent of Frost (霜降). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-11-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Start of Winter (立冬 Lìdōng)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Winter (立冬). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-11-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Minor Snow (小雪 Xiǎoxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Snow (小雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-12-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Major Snow (大雪 Dàxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Major Snow (大雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2026-12-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter Solstice (冬至 Dōngzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Winter Solstice (冬至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-1-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Minor Cold (小寒 Xiǎohán)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Cold (小寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-1-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Major Cold (大寒 Dàhán)
+DESCRIPTION:Chinese 24 Solar Terms — Major Cold (大寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-2-4@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Start of Spring (立春 Lìchūn)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Spring (立春). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-2-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Rain Water (雨水 Yǔshuǐ)
+DESCRIPTION:Chinese 24 Solar Terms — Rain Water (雨水). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-3-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Awakening of Insects (惊蛰 Jīngzhé)
+DESCRIPTION:Chinese 24 Solar Terms — Awakening of Insects (惊蛰). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-3-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Spring Equinox (春分 Chūnfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Spring Equinox (春分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-4-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Pure Brightness (清明 Qīngmíng)
+DESCRIPTION:Chinese 24 Solar Terms — Pure Brightness (清明). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-4-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Grain Rain (谷雨 Gǔyǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Rain (谷雨). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-5-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Start of Summer (立夏 Lìxià)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Summer (立夏). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-5-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Grain Buds (小满 Xiǎomǎn)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Buds (小满). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-6-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Grain in Ear (芒种 Mángzhòng)
+DESCRIPTION:Chinese 24 Solar Terms — Grain in Ear (芒种). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-6-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Summer Solstice (夏至 Xiàzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Summer Solstice (夏至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Minor Heat (小暑 Xiǎoshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Heat (小暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-7-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Major Heat (大暑 Dàshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Major Heat (大暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-8-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Start of Autumn (立秋 Lìqiū)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Autumn (立秋). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-8-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:End of Heat (处暑 Chǔshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — End of Heat (处暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-9-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:White Dew (白露 Báilù)
+DESCRIPTION:Chinese 24 Solar Terms — White Dew (白露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-9-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Autumn Equinox (秋分 Qiūfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Autumn Equinox (秋分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-10-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Cold Dew (寒露 Hánlù)
+DESCRIPTION:Chinese 24 Solar Terms — Cold Dew (寒露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-10-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Descent of Frost (霜降 Shuāngjiàng)
+DESCRIPTION:Chinese 24 Solar Terms — Descent of Frost (霜降). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-11-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Start of Winter (立冬 Lìdōng)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Winter (立冬). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-11-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Minor Snow (小雪 Xiǎoxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Snow (小雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-12-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Major Snow (大雪 Dàxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Major Snow (大雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2027-12-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Winter Solstice (冬至 Dōngzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Winter Solstice (冬至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-1-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Minor Cold (小寒 Xiǎohán)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Cold (小寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-1-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Major Cold (大寒 Dàhán)
+DESCRIPTION:Chinese 24 Solar Terms — Major Cold (大寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-2-4@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+SUMMARY:Start of Spring (立春 Lìchūn)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Spring (立春). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-2-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+SUMMARY:Rain Water (雨水 Yǔshuǐ)
+DESCRIPTION:Chinese 24 Solar Terms — Rain Water (雨水). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-3-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+SUMMARY:Awakening of Insects (惊蛰 Jīngzhé)
+DESCRIPTION:Chinese 24 Solar Terms — Awakening of Insects (惊蛰). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-3-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:Spring Equinox (春分 Chūnfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Spring Equinox (春分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-4-4@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Pure Brightness (清明 Qīngmíng)
+DESCRIPTION:Chinese 24 Solar Terms — Pure Brightness (清明). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-4-19@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+SUMMARY:Grain Rain (谷雨 Gǔyǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Rain (谷雨). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Start of Summer (立夏 Lìxià)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Summer (立夏). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-5-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:Grain Buds (小满 Xiǎomǎn)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Buds (小满). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-6-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Grain in Ear (芒种 Mángzhòng)
+DESCRIPTION:Chinese 24 Solar Terms — Grain in Ear (芒种). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-6-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:Summer Solstice (夏至 Xiàzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Summer Solstice (夏至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-7-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Minor Heat (小暑 Xiǎoshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Heat (小暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-7-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:Major Heat (大暑 Dàshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Major Heat (大暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-8-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Start of Autumn (立秋 Lìqiū)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Autumn (立秋). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-8-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:End of Heat (处暑 Chǔshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — End of Heat (处暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-9-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+SUMMARY:White Dew (白露 Báilù)
+DESCRIPTION:Chinese 24 Solar Terms — White Dew (白露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-9-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20280922
+DTEND;VALUE=DATE:20280923
+SUMMARY:Autumn Equinox (秋分 Qiūfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Autumn Equinox (秋分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-10-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:Cold Dew (寒露 Hánlù)
+DESCRIPTION:Chinese 24 Solar Terms — Cold Dew (寒露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-10-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:Descent of Frost (霜降 Shuāngjiàng)
+DESCRIPTION:Chinese 24 Solar Terms — Descent of Frost (霜降). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-11-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:Start of Winter (立冬 Lìdōng)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Winter (立冬). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-11-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281122
+DTEND;VALUE=DATE:20281123
+SUMMARY:Minor Snow (小雪 Xiǎoxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Snow (小雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-12-6@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281206
+DTEND;VALUE=DATE:20281207
+SUMMARY:Major Snow (大雪 Dàxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Major Snow (大雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2028-12-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+SUMMARY:Winter Solstice (冬至 Dōngzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Winter Solstice (冬至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-1-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290105
+DTEND;VALUE=DATE:20290106
+SUMMARY:Minor Cold (小寒 Xiǎohán)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Cold (小寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-1-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290120
+DTEND;VALUE=DATE:20290121
+SUMMARY:Major Cold (大寒 Dàhán)
+DESCRIPTION:Chinese 24 Solar Terms — Major Cold (大寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-2-3@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290203
+DTEND;VALUE=DATE:20290204
+SUMMARY:Start of Spring (立春 Lìchūn)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Spring (立春). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-2-18@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290218
+DTEND;VALUE=DATE:20290219
+SUMMARY:Rain Water (雨水 Yǔshuǐ)
+DESCRIPTION:Chinese 24 Solar Terms — Rain Water (雨水). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-3-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290305
+DTEND;VALUE=DATE:20290306
+SUMMARY:Awakening of Insects (惊蛰 Jīngzhé)
+DESCRIPTION:Chinese 24 Solar Terms — Awakening of Insects (惊蛰). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-3-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290320
+DTEND;VALUE=DATE:20290321
+SUMMARY:Spring Equinox (春分 Chūnfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Spring Equinox (春分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-4-4@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290404
+DTEND;VALUE=DATE:20290405
+SUMMARY:Pure Brightness (清明 Qīngmíng)
+DESCRIPTION:Chinese 24 Solar Terms — Pure Brightness (清明). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-4-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290420
+DTEND;VALUE=DATE:20290421
+SUMMARY:Grain Rain (谷雨 Gǔyǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Rain (谷雨). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290505
+DTEND;VALUE=DATE:20290506
+SUMMARY:Start of Summer (立夏 Lìxià)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Summer (立夏). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-5-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290521
+DTEND;VALUE=DATE:20290522
+SUMMARY:Grain Buds (小满 Xiǎomǎn)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Buds (小满). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-6-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290605
+DTEND;VALUE=DATE:20290606
+SUMMARY:Grain in Ear (芒种 Mángzhòng)
+DESCRIPTION:Chinese 24 Solar Terms — Grain in Ear (芒种). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-6-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290621
+DTEND;VALUE=DATE:20290622
+SUMMARY:Summer Solstice (夏至 Xiàzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Summer Solstice (夏至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290707
+DTEND;VALUE=DATE:20290708
+SUMMARY:Minor Heat (小暑 Xiǎoshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Heat (小暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-7-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290722
+DTEND;VALUE=DATE:20290723
+SUMMARY:Major Heat (大暑 Dàshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Major Heat (大暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-8-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290807
+DTEND;VALUE=DATE:20290808
+SUMMARY:Start of Autumn (立秋 Lìqiū)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Autumn (立秋). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-8-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290823
+DTEND;VALUE=DATE:20290824
+SUMMARY:End of Heat (处暑 Chǔshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — End of Heat (处暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-9-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290907
+DTEND;VALUE=DATE:20290908
+SUMMARY:White Dew (白露 Báilù)
+DESCRIPTION:Chinese 24 Solar Terms — White Dew (白露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-9-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20290923
+DTEND;VALUE=DATE:20290924
+SUMMARY:Autumn Equinox (秋分 Qiūfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Autumn Equinox (秋分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-10-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291009
+SUMMARY:Cold Dew (寒露 Hánlù)
+DESCRIPTION:Chinese 24 Solar Terms — Cold Dew (寒露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-10-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291023
+DTEND;VALUE=DATE:20291024
+SUMMARY:Descent of Frost (霜降 Shuāngjiàng)
+DESCRIPTION:Chinese 24 Solar Terms — Descent of Frost (霜降). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-11-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291107
+DTEND;VALUE=DATE:20291108
+SUMMARY:Start of Winter (立冬 Lìdōng)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Winter (立冬). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-11-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291122
+DTEND;VALUE=DATE:20291123
+SUMMARY:Minor Snow (小雪 Xiǎoxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Snow (小雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-12-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291207
+DTEND;VALUE=DATE:20291208
+SUMMARY:Major Snow (大雪 Dàxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Major Snow (大雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2029-12-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20291222
+SUMMARY:Winter Solstice (冬至 Dōngzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Winter Solstice (冬至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-1-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300105
+DTEND;VALUE=DATE:20300106
+SUMMARY:Minor Cold (小寒 Xiǎohán)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Cold (小寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-1-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300120
+DTEND;VALUE=DATE:20300121
+SUMMARY:Major Cold (大寒 Dàhán)
+DESCRIPTION:Chinese 24 Solar Terms — Major Cold (大寒). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-2-4@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300204
+DTEND;VALUE=DATE:20300205
+SUMMARY:Start of Spring (立春 Lìchūn)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Spring (立春). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-2-18@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300218
+DTEND;VALUE=DATE:20300219
+SUMMARY:Rain Water (雨水 Yǔshuǐ)
+DESCRIPTION:Chinese 24 Solar Terms — Rain Water (雨水). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-3-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:Awakening of Insects (惊蛰 Jīngzhé)
+DESCRIPTION:Chinese 24 Solar Terms — Awakening of Insects (惊蛰). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-3-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300320
+DTEND;VALUE=DATE:20300321
+SUMMARY:Spring Equinox (春分 Chūnfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Spring Equinox (春分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-4-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300405
+DTEND;VALUE=DATE:20300406
+SUMMARY:Pure Brightness (清明 Qīngmíng)
+DESCRIPTION:Chinese 24 Solar Terms — Pure Brightness (清明). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-4-20@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300420
+DTEND;VALUE=DATE:20300421
+SUMMARY:Grain Rain (谷雨 Gǔyǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Rain (谷雨). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-5-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300505
+DTEND;VALUE=DATE:20300506
+SUMMARY:Start of Summer (立夏 Lìxià)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Summer (立夏). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-5-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300521
+DTEND;VALUE=DATE:20300522
+SUMMARY:Grain Buds (小满 Xiǎomǎn)
+DESCRIPTION:Chinese 24 Solar Terms — Grain Buds (小满). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-6-5@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300605
+DTEND;VALUE=DATE:20300606
+SUMMARY:Grain in Ear (芒种 Mángzhòng)
+DESCRIPTION:Chinese 24 Solar Terms — Grain in Ear (芒种). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-6-21@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300621
+DTEND;VALUE=DATE:20300622
+SUMMARY:Summer Solstice (夏至 Xiàzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Summer Solstice (夏至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-7-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300707
+DTEND;VALUE=DATE:20300708
+SUMMARY:Minor Heat (小暑 Xiǎoshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Heat (小暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-7-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300723
+DTEND;VALUE=DATE:20300724
+SUMMARY:Major Heat (大暑 Dàshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — Major Heat (大暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-8-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300807
+DTEND;VALUE=DATE:20300808
+SUMMARY:Start of Autumn (立秋 Lìqiū)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Autumn (立秋). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-8-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300823
+DTEND;VALUE=DATE:20300824
+SUMMARY:End of Heat (处暑 Chǔshǔ)
+DESCRIPTION:Chinese 24 Solar Terms — End of Heat (处暑). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-9-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300907
+DTEND;VALUE=DATE:20300908
+SUMMARY:White Dew (白露 Báilù)
+DESCRIPTION:Chinese 24 Solar Terms — White Dew (白露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-9-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20300923
+DTEND;VALUE=DATE:20300924
+SUMMARY:Autumn Equinox (秋分 Qiūfēn)
+DESCRIPTION:Chinese 24 Solar Terms — Autumn Equinox (秋分). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-10-8@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301008
+DTEND;VALUE=DATE:20301009
+SUMMARY:Cold Dew (寒露 Hánlù)
+DESCRIPTION:Chinese 24 Solar Terms — Cold Dew (寒露). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-10-23@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301023
+DTEND;VALUE=DATE:20301024
+SUMMARY:Descent of Frost (霜降 Shuāngjiàng)
+DESCRIPTION:Chinese 24 Solar Terms — Descent of Frost (霜降). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-11-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301107
+DTEND;VALUE=DATE:20301108
+SUMMARY:Start of Winter (立冬 Lìdōng)
+DESCRIPTION:Chinese 24 Solar Terms — Start of Winter (立冬). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-11-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301122
+DTEND;VALUE=DATE:20301123
+SUMMARY:Minor Snow (小雪 Xiǎoxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Minor Snow (小雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-12-7@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301207
+DTEND;VALUE=DATE:20301208
+SUMMARY:Major Snow (大雪 Dàxuě)
+DESCRIPTION:Chinese 24 Solar Terms — Major Snow (大雪). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:solarterm-2030-12-22@lunarli.com
+DTSTAMP:20261212T053621Z
+DTSTART;VALUE=DATE:20301222
+DTEND;VALUE=DATE:20301223
+SUMMARY:Winter Solstice (冬至 Dōngzhì)
+DESCRIPTION:Chinese 24 Solar Terms — Winter Solstice (冬至). Learn customs & seasonal wellness at https://lunarli.com/
+URL:https://lunarli.com/
+END:VEVENT
+END:VCALENDAR
